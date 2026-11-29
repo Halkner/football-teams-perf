@@ -441,14 +441,14 @@
     {
       "matchId": 555101,
       "date": "2026-11-29T00:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 37,
       "adversario": "Botafogo FR",
       "adversarioId": 1770,
       "local": "FORA",
       "resultado": null,
-      "golsPro": null,
-      "golsContra": null
+      "golsPro": 1,
+      "golsContra": 0
     },
     {
       "matchId": 555111,
