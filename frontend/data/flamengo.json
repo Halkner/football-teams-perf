@@ -441,14 +441,14 @@
     {
       "matchId": 555104,
       "date": "2026-11-29T19:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 37,
       "adversario": "Coritiba FBC",
       "adversarioId": 4241,
       "local": "FORA",
       "resultado": null,
-      "golsPro": null,
-      "golsContra": null
+      "golsPro": 1,
+      "golsContra": 1
     },
     {
       "matchId": 555114,

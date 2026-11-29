@@ -441,14 +441,14 @@
     {
       "matchId": 555109,
       "date": "2026-11-29T19:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 37,
       "adversario": "Santos FC",
       "adversarioId": 6685,
       "local": "CASA",
       "resultado": null,
-      "golsPro": null,
-      "golsContra": null
+      "golsPro": 1,
+      "golsContra": 1
     },
     {
       "matchId": 555119,
