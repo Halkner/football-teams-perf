@@ -441,14 +441,14 @@
     {
       "matchId": 555103,
       "date": "2026-11-29T21:30:00Z",
-      "status": "IN_PLAY",
+      "status": "TIMED",
       "matchday": 37,
       "adversario": "SC Corinthians Paulista",
       "adversarioId": 1779,
       "local": "FORA",
       "resultado": null,
-      "golsPro": 0,
-      "golsContra": 3
+      "golsPro": null,
+      "golsContra": null
     },
     {
       "matchId": 555115,

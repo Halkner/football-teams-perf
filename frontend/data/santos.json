@@ -441,14 +441,14 @@
     {
       "matchId": 555109,
       "date": "2026-11-29T19:00:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "matchday": 37,
       "adversario": "EC Vitória",
       "adversarioId": 1782,
       "local": "FORA",
-      "resultado": "V",
-      "golsPro": 3,
-      "golsContra": 2
+      "resultado": null,
+      "golsPro": null,
+      "golsContra": null
     },
     {
       "matchId": 555118,
