@@ -441,12 +441,12 @@
     {
       "matchId": 555104,
       "date": "2026-11-29T19:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 37,
       "adversario": "CR Flamengo",
       "adversarioId": 1783,
       "local": "CASA",
-      "resultado": null,
+      "resultado": "E",
       "golsPro": 2,
       "golsContra": 2
     },

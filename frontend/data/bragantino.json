@@ -441,14 +441,14 @@
     {
       "matchId": 555106,
       "date": "2026-11-29T21:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 37,
       "adversario": "SC Internacional",
       "adversarioId": 6684,
       "local": "FORA",
       "resultado": null,
-      "golsPro": null,
-      "golsContra": null
+      "golsPro": 0,
+      "golsContra": 1
     },
     {
       "matchId": 555112,
