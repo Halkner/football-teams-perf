@@ -441,14 +441,14 @@
     {
       "matchId": 555100,
       "date": "2026-11-29T22:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 37,
       "adversario": "CR Vasco da Gama",
       "adversarioId": 1780,
       "local": "CASA",
-      "resultado": null,
+      "resultado": "D",
       "golsPro": 0,
-      "golsContra": 1
+      "golsContra": 2
     },
     {
       "matchId": 555111,
