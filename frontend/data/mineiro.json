@@ -459,8 +459,8 @@
       "adversarioId": 1777,
       "local": "FORA",
       "resultado": "D",
-      "golsPro": 0,
-      "golsContra": 1
+      "golsPro": 1,
+      "golsContra": 2
     }
   ]
 }
