@@ -453,14 +453,14 @@
     {
       "matchId": 555116,
       "date": "2026-12-03T00:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 38,
       "adversario": "Coritiba FBC",
       "adversarioId": 4241,
       "local": "CASA",
-      "resultado": null,
-      "golsPro": 0,
-      "golsContra": 0
+      "resultado": "E",
+      "golsPro": 1,
+      "golsContra": 1
     }
   ]
 }

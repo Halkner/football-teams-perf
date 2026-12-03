@@ -453,14 +453,14 @@
     {
       "matchId": 555113,
       "date": "2026-12-03T00:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 38,
       "adversario": "SC Internacional",
       "adversarioId": 6684,
       "local": "CASA",
-      "resultado": null,
-      "golsPro": 0,
-      "golsContra": 1
+      "resultado": "V",
+      "golsPro": 3,
+      "golsContra": 2
     }
   ]
 }

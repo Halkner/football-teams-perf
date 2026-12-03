@@ -453,13 +453,13 @@
     {
       "matchId": 555118,
       "date": "2026-12-03T00:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 38,
       "adversario": "Botafogo FR",
       "adversarioId": 1770,
       "local": "CASA",
-      "resultado": null,
-      "golsPro": 3,
+      "resultado": "V",
+      "golsPro": 4,
       "golsContra": 0
     }
   ]

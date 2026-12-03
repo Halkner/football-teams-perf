@@ -453,14 +453,14 @@
     {
       "matchId": 555112,
       "date": "2026-12-03T00:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 38,
       "adversario": "Fluminense FC",
       "adversarioId": 1765,
       "local": "CASA",
-      "resultado": null,
-      "golsPro": 0,
-      "golsContra": 0
+      "resultado": "V",
+      "golsPro": 2,
+      "golsContra": 1
     }
   ]
 }
