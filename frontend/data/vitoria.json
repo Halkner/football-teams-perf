@@ -453,14 +453,14 @@
     {
       "matchId": 555119,
       "date": "2026-12-03T00:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 38,
       "adversario": "CR Vasco da Gama",
       "adversarioId": 1780,
       "local": "FORA",
       "resultado": null,
-      "golsPro": null,
-      "golsContra": null
+      "golsPro": 0,
+      "golsContra": 1
     }
   ]
 }

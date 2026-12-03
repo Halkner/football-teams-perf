@@ -453,14 +453,14 @@
     {
       "matchId": 555118,
       "date": "2026-12-03T00:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 38,
       "adversario": "Santos FC",
       "adversarioId": 6685,
       "local": "FORA",
       "resultado": null,
-      "golsPro": null,
-      "golsContra": null
+      "golsPro": 0,
+      "golsContra": 2
     }
   ]
 }
