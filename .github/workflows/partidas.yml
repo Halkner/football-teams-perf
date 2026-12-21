@@ -1,0 +1,42 @@
+name: Atualizar partidas do Brasileirão
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+
+permissions:
+  contents: read
+concurrency:
+  group: partidas-2027
+  cancel-in-progress: false
+jobs:
+  sincronizar:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Verificar configuração
+        id: config
+        env:
+          READY: ${{ secrets.FOOTBALL_API_KEY != '' && secrets.CALENDAR_SYNC_TOKEN != '' && secrets.SUPABASE_PUBLISHABLE_KEY != '' }}
+        run: |
+          if [ "$READY" != "true" ]; then
+            echo "::warning::Configure FOOTBALL_API_KEY, CALENDAR_SYNC_TOKEN e SUPABASE_PUBLISHABLE_KEY."
+            if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then exit 1; fi
+          fi
+          echo "ready=$READY" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        if: steps.config.outputs.ready == 'true'
+        with:
+          persist-credentials: false
+          sparse-checkout: frontend/scripts
+      - uses: actions/setup-node@v4
+        if: steps.config.outputs.ready == 'true'
+        with:
+          node-version: 22
+      - run: node frontend/scripts/sync-supabase.mjs
+        if: steps.config.outputs.ready == 'true'
+        env:
+          FOOTBALL_API_KEY: ${{ secrets.FOOTBALL_API_KEY }}
+          CALENDAR_SYNC_TOKEN: ${{ secrets.CALENDAR_SYNC_TOKEN }}
+          SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
