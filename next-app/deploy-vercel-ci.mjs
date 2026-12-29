@@ -82,13 +82,16 @@ function deploy(environment){
   const args=['deploy',folder,'--project',project,'--yes','--no-wait','--json',
     '--env','SITE_URL='+origin,'--build-env','SITE_URL='+origin]
   if(environment==='production') args.push('--prod','--skip-domain')
-  const {deployment}=vercel(args,true)
-  if(deployment?.environment!==environment||!/^dpl_[a-zA-Z0-9]+$/.test(deployment.id)||
-      !/^https:\/\/[a-z0-9-]+\.vercel\.app$/.test(deployment.url)){
-    throw Error('O retorno da Vercel não confirmou o ambiente solicitado.')
+  const result=vercel(args,true)
+  const id=result.deployment?.id??result.deployment?.uid??result.id??result.uid
+  if(!/^dpl_[a-zA-Z0-9]+$/.test(id)) throw Error('A Vercel não retornou um ID de deploy válido.')
+  vercel(['deploy','wait',id,'--timeout','8m'])
+  const inspected=vercel(['inspect',id,'--json'],true)
+  const hostname=/^(?:https:\/\/)?([a-z0-9-]+\.vercel\.app)\/?$/.exec(inspected.url)?.[1]
+  if(inspected.id!==id||inspected.target!==environment||inspected.readyState!=='READY'||!hostname){
+    throw Error('A inspeção da Vercel não confirmou um deploy pronto no ambiente solicitado.')
   }
-  vercel(['deploy','wait',deployment.id,'--timeout','8m'])
-  return deployment
+  return {id,url:'https://'+hostname}
 }
 
 function summarize(url){
