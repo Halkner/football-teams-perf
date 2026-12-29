@@ -36,13 +36,21 @@ async function checkProduction(){
       process.env.GITHUB_EVENT_NAME!=='workflow_dispatch'){
     throw Error('Produção exige uma solicitação manual na main.')
   }
-  const [environment,live]=await Promise.all([
-    get(approvalApi).then(response=>response.json()),
+  const environment=await get(approvalApi).then(response=>response.json())
+  if(!environment.protection_rules?.some(rule=>rule.type==='required_reviewers'&&
+      rule.reviewers?.length===1&&rule.reviewers[0]?.type==='User'&&rule.reviewers[0].reviewer?.login==='Halkner')){
+    throw Error('Configure Halkner como único revisor obrigatório em vercel-production.')
+  }
+  if(environment.deployment_branch_policy?.custom_branch_policies!==true){
+    throw Error('Restrinja vercel-production à branch main.')
+  }
+  const [policies,live]=await Promise.all([
+    get(approvalApi+'/deployment-branch-policies').then(response=>response.json()),
     get(production).then(response=>response.text()).then(readVersion),
   ])
-  if(!environment.protection_rules?.some(rule=>rule.type==='required_reviewers'&&
-      rule.reviewers?.some(entry=>entry.type==='User'&&entry.reviewer?.login==='Halkner'))){
-    throw Error('Configure Halkner como revisor obrigatório em vercel-production.')
+  const [branch]=policies.branch_policies??[]
+  if(policies.total_count!==1||branch?.type!=='branch'||branch.name!=='main'){
+    throw Error('A única regra de deploy em vercel-production deve ser a branch main.')
   }
   if(compareVersions(version,live)<=0){
     throw Error('Incremente a versão antes de publicar. Produção: '+live+'; pacote: '+version)
@@ -112,6 +120,9 @@ switch(process.argv[2]){
     const deployment=deploy('preview')
     vercel(['alias','set',deployment.url,new URL(preview).host])
     summarize(preview)
+    if(process.env.GITHUB_STEP_SUMMARY){
+      appendFileSync(process.env.GITHUB_STEP_SUMMARY,'[Deploy desta execução]('+deployment.url+')\n')
+    }
     break
   }
   case 'release-check':

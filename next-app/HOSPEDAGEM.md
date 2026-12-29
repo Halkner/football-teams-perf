@@ -25,7 +25,7 @@ US$ 0 nos dois primeiros cenários isolados, sujeito às demais cotas. Em 50 mil
 ## Deploy pelo GitHub Actions
 
 - O workflow **Next · CI e Vercel** roda o build e os testes em PRs e mudanças relevantes. Atualizações automáticas que alteram somente `frontend/data/last.json` não disparam o workflow.
-- Um push na `main` com o CI verde atualiza `https://projeta-fc-previa.vercel.app`. O environment `vercel-preview` usa `VERCEL_PREVIEW_TOKEN` com acesso à Vercel. Configure as variáveis de runtime do Next na Vercel para cada ambiente. A prévia tem a proteção de acesso da Vercel.
+- Um push na `main` com o CI verde atualiza `https://projeta-fc-previa.vercel.app`. Restrinja `vercel-preview` à `main` e adicione `VERCEL_PREVIEW_TOKEN` com acesso ao projeto. Configure as variáveis de runtime do Next na Vercel para cada ambiente. A prévia tem a proteção de acesso da Vercel.
 - Para publicar, incremente a versão e dispare o workflow na `main` pela aba Actions com **publicar_producao** marcado. Depois que os testes e a prévia concluírem, abra a prévia para conferir. Só então use **Review deployments** para aprovar `vercel-production`. Configure `Halkner` como revisor obrigatório, limite o environment à `main` e salve `VERCEL_PRODUCTION_TOKEN` nele. A execução para se não encontrar o revisor obrigatório.
 - Após a aprovação, o workflow prepara o deploy de produção, atualiza o domínio e confere a versão, o calendário e a rota de login. Em caso de falha depois da promoção, confira o relatório do job e o histórico de deploys na Vercel para decidir sobre o rollback.
 
