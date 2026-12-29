@@ -1,4 +1,4 @@
-import {execFileSync} from 'node:child_process'
+import {spawnSync} from 'node:child_process'
 import {appendFileSync,readFileSync} from 'node:fs'
 import {setTimeout as delay} from 'node:timers/promises'
 
@@ -51,12 +51,15 @@ async function checkProduction(){
 }
 
 function vercel(args,json=false){
-  const cli=process.env.VERCEL_CLI
+  const {VERCEL_CLI:cli,VERCEL_TOKEN:token}=process.env
   if(!cli) throw Error('Caminho da CLI Vercel ausente.')
-  const output=execFileSync(process.execPath,[cli,...args,'--scope',scope],{
+  const cliArgs=[cli,...args,'--scope',scope]
+  if(token) cliArgs.push('--token',token)
+  const result=spawnSync(process.execPath,cliArgs,{
     encoding:'utf8',stdio:['ignore',json?'pipe':'inherit','inherit'],
   })
-  return json?JSON.parse(output):undefined
+  if(result.status!==0) throw Error('A CLI da Vercel falhou em '+args[0]+'.')
+  return json?JSON.parse(result.stdout):undefined
 }
 
 function deploy(environment){
