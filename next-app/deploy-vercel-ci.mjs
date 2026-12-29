@@ -100,20 +100,34 @@ function summarize(url){
   console.log('Projeta FC v'+version+' · '+url)
 }
 
+async function promoteProduction(id){
+  const token=process.env.VERCEL_TOKEN
+  if(!token) throw Error('Secret de produção da Vercel ausente.')
+  const response=await fetch(`https://api.vercel.com/v10/projects/${project}/promote/${id}`,{
+    method:'POST',headers:{Authorization:'Bearer '+token},
+    redirect:'error',signal:AbortSignal.timeout(15000),
+  })
+  if(!response.ok) throw Error('O pedido de promoção da Vercel retornou HTTP '+response.status+'.')
+  console.log('Pedido de promoção aceito pela Vercel ('+id+').')
+}
+
 async function verifyProduction(){
-  for(let attempt=0;attempt<5;attempt++){
+  const deadline=Date.now()+180000
+  while(Date.now()<deadline){
     try{
-      const [home,calendar,login]=await Promise.all([
-        get(production).then(response=>response.text()).then(readVersion),
-        get(production+'/api/calendar').then(response=>response.json()),
-        get(production+'/entrar'),
-      ])
-      if(home===version&&calendar[2026]?.games?.length===380&&calendar[2027]?.games?.length===380&&
-        login.headers.get('content-security-policy')?.includes('https://accounts.google.com/gsi/')) return
+      const home=readVersion(await (await get(production)).text())
+      if(home===version){
+        const [calendar,login]=await Promise.all([
+          get(production+'/api/calendar').then(response=>response.json()),
+          get(production+'/entrar'),
+        ])
+        if(calendar[2026]?.games?.length===380&&calendar[2027]?.games?.length===380&&
+          login.headers.get('content-security-policy')?.includes('https://accounts.google.com/gsi/')) return
+      }
     }catch(error){
       console.warn(error.message)
     }
-    if(attempt<4) await delay(4000)
+    await delay(4000)
   }
   throw Error('A validação pública falhou. Confira o deploy e avalie reverter pela Vercel.')
 }
@@ -134,7 +148,7 @@ switch(process.argv[2]){
   case 'production': {
     await checkProduction()
     const deployment=deploy('production')
-    vercel(['promote',deployment.id,'--yes','--timeout','3m'])
+    await promoteProduction(deployment.id)
     await verifyProduction()
     summarize(production)
     break
