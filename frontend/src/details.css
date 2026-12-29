@@ -1,0 +1,306 @@
+.scenario-section .scenario-meta strong {
+  font-size: clamp(21px, 2vw, 29px);
+  letter-spacing: -.025em;
+  line-height: 1.2;
+}
+.scenario-section .author-divider .author {font-size:clamp(25px,2.4vw,36px)}
+.scenario-section .source {gap:10px 16px}
+.plan-tools, .plan-tools button, .duel-header, .duel-header h2, .duel-header button,
+.duel-summary, .round-controls, .round-controls button {
+  display:flex;
+  align-items:center;
+  gap:9px;
+}
+.plan-tools {margin:0 0 14px;flex-wrap:wrap}
+.plan-tools button, .duel-summary button, .round-controls button {
+  justify-content:center;
+  background:#101e30;
+  border:1px solid #394f69;
+  color:#ecf3ff;
+  font-size:14px;
+  font-weight:600;
+  padding:10px 14px;
+  min-height:44px;
+  border-radius:9px;
+  line-height:1.3;
+  margin:0;
+}
+.detail-narrow { display: none; }
+.plan-tools .open-matches .detail-wide {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+.plan-tools .open-matches {
+  background:#102f2b;
+  color:var(--mint);
+  border-color:#306453;
+  margin-right:auto;
+}
+.plan-tools button:hover, .duel-summary button:hover, .round-controls button:enabled:hover {
+  border-color:var(--mint);
+  color:var(--mint);
+  text-decoration:none;
+}
+.duel-header, .duel-summary, .round-controls {justify-content:space-between}
+.duel-header h2 {margin:0}
+.duel-header h2 svg, .duel-summary b {color:var(--mint)}
+.duel-header button {color:#c5d6eb;min-height:44px;font-size:13px}
+.duel-header button:hover {color:white}
+.duel {margin:18px 0; font-variant-numeric:tabular-nums}
+.duel table {table-layout:fixed;margin:8px 0 16px;font-size:14px}
+.duel th,.duel td {padding:14px 6px;text-align:center}
+.duel th:first-child {width:48%;text-align:left;overflow-wrap:anywhere}
+.duel tbody th {font-weight:600}
+.duel abbr {display:none}
+.duel tbody tr:first-child :is(th,strong), .duel-list span:first-child {color:#ffc549}
+.duel tbody tr:last-child :is(th,strong), .duel-list span:last-child {color:#77baff}
+.duel td strong {font-size:19px}
+.curve-label {display:flex;align-items:baseline;gap:9px;overflow-wrap:anywhere}
+.curve-label::before {content:'';width:10px;height:10px;border-radius:50%;background:currentColor;flex:none}
+.duel-summary {flex-wrap:wrap;font-size:15px}
+.duel-summary p {margin:6px 0 0;line-height:1.5}
+.duel-summary small {color:#b6c5d8}
+.duel-summary button {color:var(--mint)}
+.duel-key,.duel-list li div {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.duel-list ol {padding:0;margin:0;list-style:none;max-height:48dvh;overflow:auto}
+.duel-list li {padding:13px 0;border-top:1px solid #324157}
+.duel-list li div {margin-top:6px}
+.duel-list {font-size:14px;line-height:1.5}
+.duel-key {font-weight:600;padding:8px 0 14px}
+.round-panel {background:#101e30;border:1px solid #344a64;border-radius:12px;margin:8px 0 16px}
+.round-controls {padding:6px;border-bottom:1px solid #344a64;text-align:center}
+.round-controls button {padding:0;width:44px;flex:none;background:#172940}
+.round-controls button:disabled {opacity:.35}
+.round-info {display:grid;gap:10px;padding:14px;font-size:14px;line-height:1.5;overflow-wrap:anywhere}
+.round-info small {font-size:12px;color:#bfd0e4}
+.round-info .tip-title {display:block;white-space:normal;overflow-wrap:anywhere}
+.round-info .tip-result span {font-size:13px}
+.round-info .tip-total b {font-size:18px}
+@media(max-width:767px){
+  .plan-tools { display: flex; flex-wrap: wrap; gap: 6px; }
+  .plan-tools > * { flex: 1 1 auto; }
+  .plan-tools .open-matches { width: auto; margin: 0; }
+  .plan-tools .creation-tools { flex: 2 1 auto; flex-wrap: nowrap; }
+  .creation-tools button { flex: 1 1 auto; white-space: nowrap; }
+  .plan-tools > .dialog-trigger { flex: 0 0 44px; }
+  .plan-tools button { font-size: 13px; padding: 6px; gap: 5px; height: 100%; }
+  .scenario-section .detail-wide,
+  .scenario-section .plan-tools .open-matches .detail-wide { display: none; }
+  .scenario-section .detail-narrow { display: inline; }
+  .scenario-section .plan-tools > .dialog-trigger .detail-narrow { display: none; }
+  .plan-tools svg {flex:none}
+  .chart .plot {height:clamp(205px,30vh,270px)}
+  .chart .row select {max-width:100%;min-width:0}
+  .duel th,.duel td {font-size:13px;padding:12px 2px}
+  .duel th:first-child {width:50%}
+  .duel thead span {display:none}
+  .duel abbr {display:inline;text-decoration:none}
+  .duel td strong {font-size:15px}
+  .duel-summary button {width:100%}
+  .curve-label {gap:5px}
+  .curve-label::before {width:7px;height:7px}
+  .duel-header h2 {font-size:24px}
+  .duel-header button {gap:3px}
+  .duel-key {font-size:12px}
+}
+@media(max-width:360px){
+  .duel-header h2 svg,.plan-tools .open-matches small {display:none}
+  .duel th:first-child {width:44%}
+  .plan-tools button {font-size:12px}
+  .plan-tools .creation-tools svg { display: none; }
+}
+
+@media(min-width:768px) and (max-width:900px){
+  .plan-tools button {font-size:13px;padding:9px}
+  .plan-tools .open-matches small {display:none}
+}
+
+.detail-intro { padding: 3px 0; gap: 4px 10px; }
+.scenario-section .source { padding-inline: 0; }
+.creation-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.plan-tools .copy-plan {
+  color: #06211d;
+  background: var(--mint);
+  border-color: var(--mint);
+}
+.plan-tools .copy-plan:hover { background: #99ffcf; }
+.plan-tools .create-blank {
+  background: transparent;
+  color: #c9d8ea;
+}
+.plan-tools .create-blank:hover {
+  color: var(--mint);
+  border-color: var(--mint);
+}
+.comparison-note {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin-top: 12px;
+  border-left: 3px solid #72baff;
+  border-radius: 4px;
+  padding: 9px 12px;
+  background: #11263b;
+  font-size: 14px;
+  color: #c8dcf3;
+}
+.comparison-note strong { color: #f1f7ff; }
+@media (max-width: 767px) {
+  .scenario-section { margin-top: 2px; }
+  .scenario-section .source { padding: 0; gap: 3px 8px; margin-bottom: 4px; }
+  .scenario-section .author-divider .author { font-size: 21px; }
+  .scenario-section .scenario-meta strong { font-size: 18px; }
+  .scenario-section .scenario-meta { gap: 5px 8px; }
+  .scenario-section .kind { font-size: 11px; padding: 4px 6px; }
+  .scenario-section .scenario-links .loss-link { min-height: 44px; }
+  .scenario-section .metrics { margin: 4px 0 8px; }
+  .scenario-section .metrics div { padding: 4px 2px; }
+  .scenario-section .metrics strong { font-size: 26px; margin-top: 2px; }
+  .metrics.pre-season { grid-template-columns: 1.3fr repeat(3,minmax(0,1fr)); }
+  .metrics.pre-season div + div { border-left: 1px solid #39495d; border-top: none; }
+  .metrics.pre-season span { letter-spacing: 0; font-size: clamp(10px,2.8vw,12px); }
+  .metrics.pre-season .rate { font-size: 11px; line-height: 1.2; margin-top: 2px; }
+  .plan-tools { gap: 6px; margin-bottom: 10px; }
+  .plan-tools button { padding: 8px 6px; }
+  .comparison-note { font-size: 13px; }
+  .scenario-section .chart > .row { gap: 8px; }
+  .scenario-section .chart .legend { margin: 9px 0; gap: 6px 12px; }
+  .detail-controls { margin-bottom: 6px; }
+  .detail-intro { font-size: 12px; padding: 0; }
+  main:has(.detail-intro, .schedule) .hero { padding: 4px 0; }
+  main:has(.detail-intro, .schedule) .hero h1 { margin-top: 2px; font-size: clamp(30px,9vw,39px); }
+  main:has(.detail-intro, .schedule) .hero h1 img { width: 37px; height: 42px; }
+  main:has(.schedule) > .back-grid { margin: 0 0 4px; }
+  .guest-save.card { padding: 8px 10px; gap: 0 10px; margin: 6px 0; }
+}
+@media (min-width: 365px) and (max-width: 767px) {
+  main:has(.detail-intro, .schedule) .hero:not(:has(.favorite-jump, .favorite [role=status]:not(:empty))) {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+  }
+  main:has(.detail-intro, .schedule) .league { gap: 6px; letter-spacing: 1px; }
+  main:has(.detail-intro, .schedule) .hero h1 { grid-area: 2 / 1 / 3 / -1; }
+}
+
+main:has(.detail-intro) .team-picker-hint { display: none; }
+
+.chart-compare {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 6px 10px;
+  min-width: 0;
+  max-width: min(60%, 520px);
+}
+.chart-compare > span:first-child {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--mint);
+  font-size: 13px;
+  font-weight: 650;
+}
+.chart-compare > span:first-child svg { flex: none; }
+.metrics .rate .detail-wide {
+  font: inherit;
+  text-transform: none;
+  letter-spacing: inherit;
+}
+.chart-compare .plan-select-control {
+  min-height: 44px;
+}
+@media (max-width: 767px) {
+  .chart .chart-heading {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .chart-compare {
+    width: 100%;
+    max-width: none;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+  }
+  .chart-compare .plan-select { font-size: 13px; }
+}
+
+.plan-select {
+  --select-inset: 12px;
+  display: block;
+  position: relative;
+  min-width: 0;
+  max-width: 100%;
+}
+.plan-select > select.plan-select-control {
+  display: block;
+  appearance: none;
+  width: 100%;
+  max-width: 100%;
+  color: transparent;
+}
+.plan-select-display {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  position: absolute;
+  inset: 0 var(--select-inset);
+  pointer-events: none;
+}
+.plan-select:hover .plan-select-display { color: var(--mint); }
+.plan-select-name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.plan-select-points {
+  flex: none;
+  color: #b6c5d8;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.detail-controls .plan-select {
+  width: min(340px, 43vw);
+  font: 700 20px var(--heading);
+  text-transform: uppercase;
+}
+.detail-controls select.plan-select-control {
+  min-height: 46px;
+  border: 1px solid #acbaca;
+  border-radius: 9px;
+  background: #09111ff2;
+}
+.chart-compare .plan-select {
+  font-weight: 600;
+}
+@media (max-width: 767px) {
+  .detail-controls .plan-select {
+    width: 100%;
+    font-size: 16px;
+  }
+}
+@supports (appearance: base-select) {
+  .plan-select > select.plan-select-control { appearance: base-select; }
+  .plan-select-control::picker-icon { display: none; }
+  .plan-select-control::picker(select) {
+    max-width: min(390px, calc(100dvw - 24px));
+    margin-inline: 10px;
+  }
+  .plan-select-control > option:not(:checked) { color: #f6f9ff; }
+}
+@media (forced-colors: active) {
+  .plan-select > select.plan-select-control {
+    appearance: auto;
+    color: ButtonText;
+  }
+  .plan-select .plan-select-display { visibility: hidden; }
+}

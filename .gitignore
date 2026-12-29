@@ -1,3 +1,5 @@
 backend/*.exe
 backend/
 .env
+.env.*
+!.env.example

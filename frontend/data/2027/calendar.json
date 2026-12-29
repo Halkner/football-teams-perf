@@ -1,0 +1,2285 @@
+{
+  "updatedAt": null,
+  "matches": [
+    {
+      "rodada": 1,
+      "datas": "(27 e 28/1)",
+      "mandante": "Fluminense",
+      "visitante": "Mirassol"
+    },
+    {
+      "rodada": 1,
+      "datas": "(27 e 28/1)",
+      "mandante": "Vasco",
+      "visitante": "Corinthians"
+    },
+    {
+      "rodada": 1,
+      "datas": "(27 e 28/1)",
+      "mandante": "Palmeiras",
+      "visitante": "Fortaleza"
+    },
+    {
+      "rodada": 1,
+      "datas": "(27 e 28/1)",
+      "mandante": "São Paulo",
+      "visitante": "Bahia"
+    },
+    {
+      "rodada": 1,
+      "datas": "(27 e 28/1)",
+      "mandante": "Novorizontino",
+      "visitante": "Coritiba"
+    },
+    {
+      "rodada": 1,
+      "datas": "(27 e 28/1)",
+      "mandante": "Atlético-MG",
+      "visitante": "Juventude"
+    },
+    {
+      "rodada": 1,
+      "datas": "(27 e 28/1)",
+      "mandante": "Grêmio",
+      "visitante": "Bragantino"
+    },
+    {
+      "rodada": 1,
+      "datas": "(27 e 28/1)",
+      "mandante": "Athletico-PR",
+      "visitante": "Santos"
+    },
+    {
+      "rodada": 1,
+      "datas": "(27 e 28/1)",
+      "mandante": "Vitória",
+      "visitante": "Cruzeiro"
+    },
+    {
+      "rodada": 1,
+      "datas": "(27 e 28/1)",
+      "mandante": "Vila Nova",
+      "visitante": "Flamengo"
+    },
+    {
+      "rodada": 2,
+      "datas": "(3 e 4/2)",
+      "mandante": "Flamengo",
+      "visitante": "Athletico-PR"
+    },
+    {
+      "rodada": 2,
+      "datas": "(3 e 4/2)",
+      "mandante": "Bragantino",
+      "visitante": "Vitória"
+    },
+    {
+      "rodada": 2,
+      "datas": "(3 e 4/2)",
+      "mandante": "Corinthians",
+      "visitante": "Fluminense"
+    },
+    {
+      "rodada": 2,
+      "datas": "(3 e 4/2)",
+      "mandante": "Santos",
+      "visitante": "Atlético-MG"
+    },
+    {
+      "rodada": 2,
+      "datas": "(3 e 4/2)",
+      "mandante": "Mirassol",
+      "visitante": "Grêmio"
+    },
+    {
+      "rodada": 2,
+      "datas": "(3 e 4/2)",
+      "mandante": "Cruzeiro",
+      "visitante": "Palmeiras"
+    },
+    {
+      "rodada": 2,
+      "datas": "(3 e 4/2)",
+      "mandante": "Juventude",
+      "visitante": "São Paulo"
+    },
+    {
+      "rodada": 2,
+      "datas": "(3 e 4/2)",
+      "mandante": "Coritiba",
+      "visitante": "Vasco"
+    },
+    {
+      "rodada": 2,
+      "datas": "(3 e 4/2)",
+      "mandante": "Bahia",
+      "visitante": "Novorizontino"
+    },
+    {
+      "rodada": 2,
+      "datas": "(3 e 4/2)",
+      "mandante": "Fortaleza",
+      "visitante": "Vila Nova"
+    },
+    {
+      "rodada": 3,
+      "datas": "(10 e 11/2)",
+      "mandante": "Fluminense",
+      "visitante": "Bahia"
+    },
+    {
+      "rodada": 3,
+      "datas": "(10 e 11/2)",
+      "mandante": "Bragantino",
+      "visitante": "Mirassol"
+    },
+    {
+      "rodada": 3,
+      "datas": "(10 e 11/2)",
+      "mandante": "Palmeiras",
+      "visitante": "Vasco"
+    },
+    {
+      "rodada": 3,
+      "datas": "(10 e 11/2)",
+      "mandante": "São Paulo",
+      "visitante": "Cruzeiro"
+    },
+    {
+      "rodada": 3,
+      "datas": "(10 e 11/2)",
+      "mandante": "Novorizontino",
+      "visitante": "Santos"
+    },
+    {
+      "rodada": 3,
+      "datas": "(10 e 11/2)",
+      "mandante": "Atlético-MG",
+      "visitante": "Corinthians"
+    },
+    {
+      "rodada": 3,
+      "datas": "(10 e 11/2)",
+      "mandante": "Grêmio",
+      "visitante": "Flamengo"
+    },
+    {
+      "rodada": 3,
+      "datas": "(10 e 11/2)",
+      "mandante": "Athletico-PR",
+      "visitante": "Juventude"
+    },
+    {
+      "rodada": 3,
+      "datas": "(10 e 11/2)",
+      "mandante": "Vitória",
+      "visitante": "Vila Nova"
+    },
+    {
+      "rodada": 3,
+      "datas": "(10 e 11/2)",
+      "mandante": "Fortaleza",
+      "visitante": "Coritiba"
+    },
+    {
+      "rodada": 4,
+      "datas": "(17 e 18/2)",
+      "mandante": "Flamengo",
+      "visitante": "Fortaleza"
+    },
+    {
+      "rodada": 4,
+      "datas": "(17 e 18/2)",
+      "mandante": "Vasco",
+      "visitante": "Novorizontino"
+    },
+    {
+      "rodada": 4,
+      "datas": "(17 e 18/2)",
+      "mandante": "Corinthians",
+      "visitante": "Bragantino"
+    },
+    {
+      "rodada": 4,
+      "datas": "(17 e 18/2)",
+      "mandante": "Santos",
+      "visitante": "Vitória"
+    },
+    {
+      "rodada": 4,
+      "datas": "(17 e 18/2)",
+      "mandante": "Mirassol",
+      "visitante": "São Paulo"
+    },
+    {
+      "rodada": 4,
+      "datas": "(17 e 18/2)",
+      "mandante": "Cruzeiro",
+      "visitante": "Fluminense"
+    },
+    {
+      "rodada": 4,
+      "datas": "(17 e 18/2)",
+      "mandante": "Juventude",
+      "visitante": "Palmeiras"
+    },
+    {
+      "rodada": 4,
+      "datas": "(17 e 18/2)",
+      "mandante": "Coritiba",
+      "visitante": "Grêmio"
+    },
+    {
+      "rodada": 4,
+      "datas": "(17 e 18/2)",
+      "mandante": "Bahia",
+      "visitante": "Atlético-MG"
+    },
+    {
+      "rodada": 4,
+      "datas": "(17 e 18/2)",
+      "mandante": "Vila Nova",
+      "visitante": "Athletico-PR"
+    },
+    {
+      "rodada": 5,
+      "datas": "(10 e 11/3)",
+      "mandante": "Fluminense",
+      "visitante": "Grêmio"
+    },
+    {
+      "rodada": 5,
+      "datas": "(10 e 11/3)",
+      "mandante": "Vasco",
+      "visitante": "Flamengo"
+    },
+    {
+      "rodada": 5,
+      "datas": "(10 e 11/3)",
+      "mandante": "Palmeiras",
+      "visitante": "Mirassol"
+    },
+    {
+      "rodada": 5,
+      "datas": "(10 e 11/3)",
+      "mandante": "São Paulo",
+      "visitante": "Corinthians"
+    },
+    {
+      "rodada": 5,
+      "datas": "(10 e 11/3)",
+      "mandante": "Novorizontino",
+      "visitante": "Bragantino"
+    },
+    {
+      "rodada": 5,
+      "datas": "(10 e 11/3)",
+      "mandante": "Atlético-MG",
+      "visitante": "Cruzeiro"
+    },
+    {
+      "rodada": 5,
+      "datas": "(10 e 11/3)",
+      "mandante": "Juventude",
+      "visitante": "Vila Nova"
+    },
+    {
+      "rodada": 5,
+      "datas": "(10 e 11/3)",
+      "mandante": "Athletico-PR",
+      "visitante": "Coritiba"
+    },
+    {
+      "rodada": 5,
+      "datas": "(10 e 11/3)",
+      "mandante": "Bahia",
+      "visitante": "Vitória"
+    },
+    {
+      "rodada": 5,
+      "datas": "(10 e 11/3)",
+      "mandante": "Fortaleza",
+      "visitante": "Santos"
+    },
+    {
+      "rodada": 6,
+      "datas": "(13, 14 e 15/3)",
+      "mandante": "Flamengo",
+      "visitante": "Juventude"
+    },
+    {
+      "rodada": 6,
+      "datas": "(13, 14 e 15/3)",
+      "mandante": "Bragantino",
+      "visitante": "Coritiba"
+    },
+    {
+      "rodada": 6,
+      "datas": "(13, 14 e 15/3)",
+      "mandante": "Corinthians",
+      "visitante": "Novorizontino"
+    },
+    {
+      "rodada": 6,
+      "datas": "(13, 14 e 15/3)",
+      "mandante": "Santos",
+      "visitante": "Palmeiras"
+    },
+    {
+      "rodada": 6,
+      "datas": "(13, 14 e 15/3)",
+      "mandante": "Mirassol",
+      "visitante": "Fortaleza"
+    },
+    {
+      "rodada": 6,
+      "datas": "(13, 14 e 15/3)",
+      "mandante": "Cruzeiro",
+      "visitante": "Bahia"
+    },
+    {
+      "rodada": 6,
+      "datas": "(13, 14 e 15/3)",
+      "mandante": "Grêmio",
+      "visitante": "Atlético-MG"
+    },
+    {
+      "rodada": 6,
+      "datas": "(13, 14 e 15/3)",
+      "mandante": "Athletico-PR",
+      "visitante": "Fluminense"
+    },
+    {
+      "rodada": 6,
+      "datas": "(13, 14 e 15/3)",
+      "mandante": "Vitória",
+      "visitante": "São Paulo"
+    },
+    {
+      "rodada": 6,
+      "datas": "(13, 14 e 15/3)",
+      "mandante": "Vila Nova",
+      "visitante": "Vasco"
+    },
+    {
+      "rodada": 7,
+      "datas": "(20 e 21/3)",
+      "mandante": "Fluminense",
+      "visitante": "Vila Nova"
+    },
+    {
+      "rodada": 7,
+      "datas": "(20 e 21/3)",
+      "mandante": "Vasco",
+      "visitante": "Athletico-PR"
+    },
+    {
+      "rodada": 7,
+      "datas": "(20 e 21/3)",
+      "mandante": "Palmeiras",
+      "visitante": "Flamengo"
+    },
+    {
+      "rodada": 7,
+      "datas": "(20 e 21/3)",
+      "mandante": "São Paulo",
+      "visitante": "Grêmio"
+    },
+    {
+      "rodada": 7,
+      "datas": "(20 e 21/3)",
+      "mandante": "Novorizontino",
+      "visitante": "Vitória"
+    },
+    {
+      "rodada": 7,
+      "datas": "(20 e 21/3)",
+      "mandante": "Atlético-MG",
+      "visitante": "Bragantino"
+    },
+    {
+      "rodada": 7,
+      "datas": "(20 e 21/3)",
+      "mandante": "Juventude",
+      "visitante": "Cruzeiro"
+    },
+    {
+      "rodada": 7,
+      "datas": "(20 e 21/3)",
+      "mandante": "Coritiba",
+      "visitante": "Mirassol"
+    },
+    {
+      "rodada": 7,
+      "datas": "(20 e 21/3)",
+      "mandante": "Bahia",
+      "visitante": "Santos"
+    },
+    {
+      "rodada": 7,
+      "datas": "(20 e 21/3)",
+      "mandante": "Fortaleza",
+      "visitante": "Corinthians"
+    },
+    {
+      "rodada": 8,
+      "datas": "(31/3 e 1/4)",
+      "mandante": "Fluminense",
+      "visitante": "Atlético-MG"
+    },
+    {
+      "rodada": 8,
+      "datas": "(31/3 e 1/4)",
+      "mandante": "Bragantino",
+      "visitante": "São Paulo"
+    },
+    {
+      "rodada": 8,
+      "datas": "(31/3 e 1/4)",
+      "mandante": "Corinthians",
+      "visitante": "Coritiba"
+    },
+    {
+      "rodada": 8,
+      "datas": "(31/3 e 1/4)",
+      "mandante": "Santos",
+      "visitante": "Flamengo"
+    },
+    {
+      "rodada": 8,
+      "datas": "(31/3 e 1/4)",
+      "mandante": "Mirassol",
+      "visitante": "Bahia"
+    },
+    {
+      "rodada": 8,
+      "datas": "(31/3 e 1/4)",
+      "mandante": "Cruzeiro",
+      "visitante": "Vasco"
+    },
+    {
+      "rodada": 8,
+      "datas": "(31/3 e 1/4)",
+      "mandante": "Grêmio",
+      "visitante": "Fortaleza"
+    },
+    {
+      "rodada": 8,
+      "datas": "(31/3 e 1/4)",
+      "mandante": "Athletico-PR",
+      "visitante": "Novorizontino"
+    },
+    {
+      "rodada": 8,
+      "datas": "(31/3 e 1/4)",
+      "mandante": "Vitória",
+      "visitante": "Juventude"
+    },
+    {
+      "rodada": 8,
+      "datas": "(31/3 e 1/4)",
+      "mandante": "Vila Nova",
+      "visitante": "Palmeiras"
+    },
+    {
+      "rodada": 9,
+      "datas": "(3, 4 e 5/4)",
+      "mandante": "Flamengo",
+      "visitante": "Cruzeiro"
+    },
+    {
+      "rodada": 9,
+      "datas": "(3, 4 e 5/4)",
+      "mandante": "Vasco",
+      "visitante": "Grêmio"
+    },
+    {
+      "rodada": 9,
+      "datas": "(3, 4 e 5/4)",
+      "mandante": "Palmeiras",
+      "visitante": "Athletico-PR"
+    },
+    {
+      "rodada": 9,
+      "datas": "(3, 4 e 5/4)",
+      "mandante": "Santos",
+      "visitante": "São Paulo"
+    },
+    {
+      "rodada": 9,
+      "datas": "(3, 4 e 5/4)",
+      "mandante": "Novorizontino",
+      "visitante": "Mirassol"
+    },
+    {
+      "rodada": 9,
+      "datas": "(3, 4 e 5/4)",
+      "mandante": "Atlético-MG",
+      "visitante": "Vitória"
+    },
+    {
+      "rodada": 9,
+      "datas": "(3, 4 e 5/4)",
+      "mandante": "Juventude",
+      "visitante": "Fluminense"
+    },
+    {
+      "rodada": 9,
+      "datas": "(3, 4 e 5/4)",
+      "mandante": "Coritiba",
+      "visitante": "Vila Nova"
+    },
+    {
+      "rodada": 9,
+      "datas": "(3, 4 e 5/4)",
+      "mandante": "Bahia",
+      "visitante": "Corinthians"
+    },
+    {
+      "rodada": 9,
+      "datas": "(3, 4 e 5/4)",
+      "mandante": "Fortaleza",
+      "visitante": "Bragantino"
+    },
+    {
+      "rodada": 10,
+      "datas": "(10, 11 e 12/4)",
+      "mandante": "Fluminense",
+      "visitante": "Flamengo"
+    },
+    {
+      "rodada": 10,
+      "datas": "(10, 11 e 12/4)",
+      "mandante": "Bragantino",
+      "visitante": "Juventude"
+    },
+    {
+      "rodada": 10,
+      "datas": "(10, 11 e 12/4)",
+      "mandante": "Palmeiras",
+      "visitante": "Corinthians"
+    },
+    {
+      "rodada": 10,
+      "datas": "(10, 11 e 12/4)",
+      "mandante": "São Paulo",
+      "visitante": "Novorizontino"
+    },
+    {
+      "rodada": 10,
+      "datas": "(10, 11 e 12/4)",
+      "mandante": "Mirassol",
+      "visitante": "Cruzeiro"
+    },
+    {
+      "rodada": 10,
+      "datas": "(10, 11 e 12/4)",
+      "mandante": "Atlético-MG",
+      "visitante": "Coritiba"
+    },
+    {
+      "rodada": 10,
+      "datas": "(10, 11 e 12/4)",
+      "mandante": "Grêmio",
+      "visitante": "Santos"
+    },
+    {
+      "rodada": 10,
+      "datas": "(10, 11 e 12/4)",
+      "mandante": "Athletico-PR",
+      "visitante": "Fortaleza"
+    },
+    {
+      "rodada": 10,
+      "datas": "(10, 11 e 12/4)",
+      "mandante": "Vitória",
+      "visitante": "Vasco"
+    },
+    {
+      "rodada": 10,
+      "datas": "(10, 11 e 12/4)",
+      "mandante": "Vila Nova",
+      "visitante": "Bahia"
+    },
+    {
+      "rodada": 11,
+      "datas": "(17, 18 e 19/4)",
+      "mandante": "Flamengo",
+      "visitante": "Vitória"
+    },
+    {
+      "rodada": 11,
+      "datas": "(17, 18 e 19/4)",
+      "mandante": "Vasco",
+      "visitante": "Atlético-MG"
+    },
+    {
+      "rodada": 11,
+      "datas": "(17, 18 e 19/4)",
+      "mandante": "Corinthians",
+      "visitante": "Vila Nova"
+    },
+    {
+      "rodada": 11,
+      "datas": "(17, 18 e 19/4)",
+      "mandante": "Santos",
+      "visitante": "Mirassol"
+    },
+    {
+      "rodada": 11,
+      "datas": "(17, 18 e 19/4)",
+      "mandante": "Novorizontino",
+      "visitante": "Palmeiras"
+    },
+    {
+      "rodada": 11,
+      "datas": "(17, 18 e 19/4)",
+      "mandante": "Cruzeiro",
+      "visitante": "Athletico-PR"
+    },
+    {
+      "rodada": 11,
+      "datas": "(17, 18 e 19/4)",
+      "mandante": "Juventude",
+      "visitante": "Grêmio"
+    },
+    {
+      "rodada": 11,
+      "datas": "(17, 18 e 19/4)",
+      "mandante": "Coritiba",
+      "visitante": "São Paulo"
+    },
+    {
+      "rodada": 11,
+      "datas": "(17, 18 e 19/4)",
+      "mandante": "Bahia",
+      "visitante": "Bragantino"
+    },
+    {
+      "rodada": 11,
+      "datas": "(17, 18 e 19/4)",
+      "mandante": "Fortaleza",
+      "visitante": "Fluminense"
+    },
+    {
+      "rodada": 12,
+      "datas": "(24, 25 e 26/4)",
+      "mandante": "Fluminense",
+      "visitante": "Santos"
+    },
+    {
+      "rodada": 12,
+      "datas": "(24, 25 e 26/4)",
+      "mandante": "Bragantino",
+      "visitante": "Cruzeiro"
+    },
+    {
+      "rodada": 12,
+      "datas": "(24, 25 e 26/4)",
+      "mandante": "Corinthians",
+      "visitante": "Juventude"
+    },
+    {
+      "rodada": 12,
+      "datas": "(24, 25 e 26/4)",
+      "mandante": "São Paulo",
+      "visitante": "Vasco"
+    },
+    {
+      "rodada": 12,
+      "datas": "(24, 25 e 26/4)",
+      "mandante": "Mirassol",
+      "visitante": "Flamengo"
+    },
+    {
+      "rodada": 12,
+      "datas": "(24, 25 e 26/4)",
+      "mandante": "Atlético-MG",
+      "visitante": "Vila Nova"
+    },
+    {
+      "rodada": 12,
+      "datas": "(24, 25 e 26/4)",
+      "mandante": "Grêmio",
+      "visitante": "Athletico-PR"
+    },
+    {
+      "rodada": 12,
+      "datas": "(24, 25 e 26/4)",
+      "mandante": "Coritiba",
+      "visitante": "Bahia"
+    },
+    {
+      "rodada": 12,
+      "datas": "(24, 25 e 26/4)",
+      "mandante": "Vitória",
+      "visitante": "Palmeiras"
+    },
+    {
+      "rodada": 12,
+      "datas": "(24, 25 e 26/4)",
+      "mandante": "Fortaleza",
+      "visitante": "Novorizontino"
+    },
+    {
+      "rodada": 13,
+      "datas": "(1, 2 e 3/5)",
+      "mandante": "Flamengo",
+      "visitante": "Corinthians"
+    },
+    {
+      "rodada": 13,
+      "datas": "(1, 2 e 3/5)",
+      "mandante": "Vasco",
+      "visitante": "Bragantino"
+    },
+    {
+      "rodada": 13,
+      "datas": "(1, 2 e 3/5)",
+      "mandante": "Palmeiras",
+      "visitante": "Atlético-MG"
+    },
+    {
+      "rodada": 13,
+      "datas": "(1, 2 e 3/5)",
+      "mandante": "Santos",
+      "visitante": "Coritiba"
+    },
+    {
+      "rodada": 13,
+      "datas": "(1, 2 e 3/5)",
+      "mandante": "Novorizontino",
+      "visitante": "Fluminense"
+    },
+    {
+      "rodada": 13,
+      "datas": "(1, 2 e 3/5)",
+      "mandante": "Cruzeiro",
+      "visitante": "Grêmio"
+    },
+    {
+      "rodada": 13,
+      "datas": "(1, 2 e 3/5)",
+      "mandante": "Juventude",
+      "visitante": "Mirassol"
+    },
+    {
+      "rodada": 13,
+      "datas": "(1, 2 e 3/5)",
+      "mandante": "Athletico-PR",
+      "visitante": "Vitória"
+    },
+    {
+      "rodada": 13,
+      "datas": "(1, 2 e 3/5)",
+      "mandante": "Bahia",
+      "visitante": "Fortaleza"
+    },
+    {
+      "rodada": 13,
+      "datas": "(1, 2 e 3/5)",
+      "mandante": "Vila Nova",
+      "visitante": "São Paulo"
+    },
+    {
+      "rodada": 14,
+      "datas": "(8, 9 e 10/5)",
+      "mandante": "Fluminense",
+      "visitante": "Vasco"
+    },
+    {
+      "rodada": 14,
+      "datas": "(8, 9 e 10/5)",
+      "mandante": "Bragantino",
+      "visitante": "Palmeiras"
+    },
+    {
+      "rodada": 14,
+      "datas": "(8, 9 e 10/5)",
+      "mandante": "Corinthians",
+      "visitante": "Santos"
+    },
+    {
+      "rodada": 14,
+      "datas": "(8, 9 e 10/5)",
+      "mandante": "São Paulo",
+      "visitante": "Athletico-PR"
+    },
+    {
+      "rodada": 14,
+      "datas": "(8, 9 e 10/5)",
+      "mandante": "Novorizontino",
+      "visitante": "Vila Nova"
+    },
+    {
+      "rodada": 14,
+      "datas": "(8, 9 e 10/5)",
+      "mandante": "Atlético-MG",
+      "visitante": "Mirassol"
+    },
+    {
+      "rodada": 14,
+      "datas": "(8, 9 e 10/5)",
+      "mandante": "Grêmio",
+      "visitante": "Vitória"
+    },
+    {
+      "rodada": 14,
+      "datas": "(8, 9 e 10/5)",
+      "mandante": "Coritiba",
+      "visitante": "Cruzeiro"
+    },
+    {
+      "rodada": 14,
+      "datas": "(8, 9 e 10/5)",
+      "mandante": "Bahia",
+      "visitante": "Flamengo"
+    },
+    {
+      "rodada": 14,
+      "datas": "(8, 9 e 10/5)",
+      "mandante": "Fortaleza",
+      "visitante": "Juventude"
+    },
+    {
+      "rodada": 15,
+      "datas": "(15, 16 e 17/5)",
+      "mandante": "Flamengo",
+      "visitante": "Novorizontino"
+    },
+    {
+      "rodada": 15,
+      "datas": "(15, 16 e 17/5)",
+      "mandante": "Vasco",
+      "visitante": "Bahia"
+    },
+    {
+      "rodada": 15,
+      "datas": "(15, 16 e 17/5)",
+      "mandante": "Palmeiras",
+      "visitante": "São Paulo"
+    },
+    {
+      "rodada": 15,
+      "datas": "(15, 16 e 17/5)",
+      "mandante": "Santos",
+      "visitante": "Bragantino"
+    },
+    {
+      "rodada": 15,
+      "datas": "(15, 16 e 17/5)",
+      "mandante": "Mirassol",
+      "visitante": "Corinthians"
+    },
+    {
+      "rodada": 15,
+      "datas": "(15, 16 e 17/5)",
+      "mandante": "Cruzeiro",
+      "visitante": "Fortaleza"
+    },
+    {
+      "rodada": 15,
+      "datas": "(15, 16 e 17/5)",
+      "mandante": "Juventude",
+      "visitante": "Coritiba"
+    },
+    {
+      "rodada": 15,
+      "datas": "(15, 16 e 17/5)",
+      "mandante": "Athletico-PR",
+      "visitante": "Atlético-MG"
+    },
+    {
+      "rodada": 15,
+      "datas": "(15, 16 e 17/5)",
+      "mandante": "Vitória",
+      "visitante": "Fluminense"
+    },
+    {
+      "rodada": 15,
+      "datas": "(15, 16 e 17/5)",
+      "mandante": "Vila Nova",
+      "visitante": "Grêmio"
+    },
+    {
+      "rodada": 16,
+      "datas": "(22, 23 e 24/5)",
+      "mandante": "Fluminense",
+      "visitante": "Palmeiras"
+    },
+    {
+      "rodada": 16,
+      "datas": "(22, 23 e 24/5)",
+      "mandante": "Bragantino",
+      "visitante": "Vila Nova"
+    },
+    {
+      "rodada": 16,
+      "datas": "(22, 23 e 24/5)",
+      "mandante": "Corinthians",
+      "visitante": "Cruzeiro"
+    },
+    {
+      "rodada": 16,
+      "datas": "(22, 23 e 24/5)",
+      "mandante": "Santos",
+      "visitante": "Juventude"
+    },
+    {
+      "rodada": 16,
+      "datas": "(22, 23 e 24/5)",
+      "mandante": "Mirassol",
+      "visitante": "Vasco"
+    },
+    {
+      "rodada": 16,
+      "datas": "(22, 23 e 24/5)",
+      "mandante": "Atlético-MG",
+      "visitante": "São Paulo"
+    },
+    {
+      "rodada": 16,
+      "datas": "(22, 23 e 24/5)",
+      "mandante": "Grêmio",
+      "visitante": "Novorizontino"
+    },
+    {
+      "rodada": 16,
+      "datas": "(22, 23 e 24/5)",
+      "mandante": "Coritiba",
+      "visitante": "Flamengo"
+    },
+    {
+      "rodada": 16,
+      "datas": "(22, 23 e 24/5)",
+      "mandante": "Bahia",
+      "visitante": "Athletico-PR"
+    },
+    {
+      "rodada": 16,
+      "datas": "(22, 23 e 24/5)",
+      "mandante": "Fortaleza",
+      "visitante": "Vitória"
+    },
+    {
+      "rodada": 17,
+      "datas": "(29, 30 e 31/5)",
+      "mandante": "Flamengo",
+      "visitante": "Bragantino"
+    },
+    {
+      "rodada": 17,
+      "datas": "(29, 30 e 31/5)",
+      "mandante": "Vasco",
+      "visitante": "Fortaleza"
+    },
+    {
+      "rodada": 17,
+      "datas": "(29, 30 e 31/5)",
+      "mandante": "Palmeiras",
+      "visitante": "Grêmio"
+    },
+    {
+      "rodada": 17,
+      "datas": "(29, 30 e 31/5)",
+      "mandante": "São Paulo",
+      "visitante": "Fluminense"
+    },
+    {
+      "rodada": 17,
+      "datas": "(29, 30 e 31/5)",
+      "mandante": "Novorizontino",
+      "visitante": "Atlético-MG"
+    },
+    {
+      "rodada": 17,
+      "datas": "(29, 30 e 31/5)",
+      "mandante": "Cruzeiro",
+      "visitante": "Santos"
+    },
+    {
+      "rodada": 17,
+      "datas": "(29, 30 e 31/5)",
+      "mandante": "Juventude",
+      "visitante": "Bahia"
+    },
+    {
+      "rodada": 17,
+      "datas": "(29, 30 e 31/5)",
+      "mandante": "Athletico-PR",
+      "visitante": "Corinthians"
+    },
+    {
+      "rodada": 17,
+      "datas": "(29, 30 e 31/5)",
+      "mandante": "Vitória",
+      "visitante": "Coritiba"
+    },
+    {
+      "rodada": 17,
+      "datas": "(29, 30 e 31/5)",
+      "mandante": "Vila Nova",
+      "visitante": "Mirassol"
+    },
+    {
+      "rodada": 18,
+      "datas": "(5 e 6/6)",
+      "mandante": "Flamengo",
+      "visitante": "São Paulo"
+    },
+    {
+      "rodada": 18,
+      "datas": "(5 e 6/6)",
+      "mandante": "Bragantino",
+      "visitante": "Fluminense"
+    },
+    {
+      "rodada": 18,
+      "datas": "(5 e 6/6)",
+      "mandante": "Corinthians",
+      "visitante": "Vitória"
+    },
+    {
+      "rodada": 18,
+      "datas": "(5 e 6/6)",
+      "mandante": "Santos",
+      "visitante": "Vila Nova"
+    },
+    {
+      "rodada": 18,
+      "datas": "(5 e 6/6)",
+      "mandante": "Mirassol",
+      "visitante": "Athletico-PR"
+    },
+    {
+      "rodada": 18,
+      "datas": "(5 e 6/6)",
+      "mandante": "Cruzeiro",
+      "visitante": "Novorizontino"
+    },
+    {
+      "rodada": 18,
+      "datas": "(5 e 6/6)",
+      "mandante": "Juventude",
+      "visitante": "Vasco"
+    },
+    {
+      "rodada": 18,
+      "datas": "(5 e 6/6)",
+      "mandante": "Coritiba",
+      "visitante": "Palmeiras"
+    },
+    {
+      "rodada": 18,
+      "datas": "(5 e 6/6)",
+      "mandante": "Bahia",
+      "visitante": "Grêmio"
+    },
+    {
+      "rodada": 18,
+      "datas": "(5 e 6/6)",
+      "mandante": "Fortaleza",
+      "visitante": "Atlético-MG"
+    },
+    {
+      "rodada": 19,
+      "datas": "(16 e 17/6)",
+      "mandante": "Fluminense",
+      "visitante": "Coritiba"
+    },
+    {
+      "rodada": 19,
+      "datas": "(16 e 17/6)",
+      "mandante": "Vasco",
+      "visitante": "Santos"
+    },
+    {
+      "rodada": 19,
+      "datas": "(16 e 17/6)",
+      "mandante": "Palmeiras",
+      "visitante": "Bahia"
+    },
+    {
+      "rodada": 19,
+      "datas": "(16 e 17/6)",
+      "mandante": "São Paulo",
+      "visitante": "Fortaleza"
+    },
+    {
+      "rodada": 19,
+      "datas": "(16 e 17/6)",
+      "mandante": "Novorizontino",
+      "visitante": "Juventude"
+    },
+    {
+      "rodada": 19,
+      "datas": "(16 e 17/6)",
+      "mandante": "Atlético-MG",
+      "visitante": "Flamengo"
+    },
+    {
+      "rodada": 19,
+      "datas": "(16 e 17/6)",
+      "mandante": "Grêmio",
+      "visitante": "Corinthians"
+    },
+    {
+      "rodada": 19,
+      "datas": "(16 e 17/6)",
+      "mandante": "Athletico-PR",
+      "visitante": "Bragantino"
+    },
+    {
+      "rodada": 19,
+      "datas": "(16 e 17/6)",
+      "mandante": "Vitória",
+      "visitante": "Mirassol"
+    },
+    {
+      "rodada": 19,
+      "datas": "(16 e 17/6)",
+      "mandante": "Vila Nova",
+      "visitante": "Cruzeiro"
+    },
+    {
+      "rodada": 20,
+      "datas": "(28 e 29/7)",
+      "mandante": "Flamengo",
+      "visitante": "Vila Nova"
+    },
+    {
+      "rodada": 20,
+      "datas": "(28 e 29/7)",
+      "mandante": "Bragantino",
+      "visitante": "Grêmio"
+    },
+    {
+      "rodada": 20,
+      "datas": "(28 e 29/7)",
+      "mandante": "Corinthians",
+      "visitante": "Vasco"
+    },
+    {
+      "rodada": 20,
+      "datas": "(28 e 29/7)",
+      "mandante": "Santos",
+      "visitante": "Athletico-PR"
+    },
+    {
+      "rodada": 20,
+      "datas": "(28 e 29/7)",
+      "mandante": "Mirassol",
+      "visitante": "Fluminense"
+    },
+    {
+      "rodada": 20,
+      "datas": "(28 e 29/7)",
+      "mandante": "Cruzeiro",
+      "visitante": "Vitória"
+    },
+    {
+      "rodada": 20,
+      "datas": "(28 e 29/7)",
+      "mandante": "Juventude",
+      "visitante": "Atlético-MG"
+    },
+    {
+      "rodada": 20,
+      "datas": "(28 e 29/7)",
+      "mandante": "Coritiba",
+      "visitante": "Novorizontino"
+    },
+    {
+      "rodada": 20,
+      "datas": "(28 e 29/7)",
+      "mandante": "Bahia",
+      "visitante": "São Paulo"
+    },
+    {
+      "rodada": 20,
+      "datas": "(28 e 29/7)",
+      "mandante": "Fortaleza",
+      "visitante": "Palmeiras"
+    },
+    {
+      "rodada": 21,
+      "datas": "(31/7, 1 e 2/8)",
+      "mandante": "Fluminense",
+      "visitante": "Corinthians"
+    },
+    {
+      "rodada": 21,
+      "datas": "(31/7, 1 e 2/8)",
+      "mandante": "Vasco",
+      "visitante": "Coritiba"
+    },
+    {
+      "rodada": 21,
+      "datas": "(31/7, 1 e 2/8)",
+      "mandante": "Palmeiras",
+      "visitante": "Cruzeiro"
+    },
+    {
+      "rodada": 21,
+      "datas": "(31/7, 1 e 2/8)",
+      "mandante": "São Paulo",
+      "visitante": "Juventude"
+    },
+    {
+      "rodada": 21,
+      "datas": "(31/7, 1 e 2/8)",
+      "mandante": "Novorizontino",
+      "visitante": "Bahia"
+    },
+    {
+      "rodada": 21,
+      "datas": "(31/7, 1 e 2/8)",
+      "mandante": "Atlético-MG",
+      "visitante": "Santos"
+    },
+    {
+      "rodada": 21,
+      "datas": "(31/7, 1 e 2/8)",
+      "mandante": "Grêmio",
+      "visitante": "Mirassol"
+    },
+    {
+      "rodada": 21,
+      "datas": "(31/7, 1 e 2/8)",
+      "mandante": "Athletico-PR",
+      "visitante": "Flamengo"
+    },
+    {
+      "rodada": 21,
+      "datas": "(31/7, 1 e 2/8)",
+      "mandante": "Vitória",
+      "visitante": "Bragantino"
+    },
+    {
+      "rodada": 21,
+      "datas": "(31/7, 1 e 2/8)",
+      "mandante": "Vila Nova",
+      "visitante": "Fortaleza"
+    },
+    {
+      "rodada": 22,
+      "datas": "(4 e 5/8)",
+      "mandante": "Flamengo",
+      "visitante": "Grêmio"
+    },
+    {
+      "rodada": 22,
+      "datas": "(4 e 5/8)",
+      "mandante": "Vasco",
+      "visitante": "Palmeiras"
+    },
+    {
+      "rodada": 22,
+      "datas": "(4 e 5/8)",
+      "mandante": "Corinthians",
+      "visitante": "Atlético-MG"
+    },
+    {
+      "rodada": 22,
+      "datas": "(4 e 5/8)",
+      "mandante": "Santos",
+      "visitante": "Novorizontino"
+    },
+    {
+      "rodada": 22,
+      "datas": "(4 e 5/8)",
+      "mandante": "Mirassol",
+      "visitante": "Bragantino"
+    },
+    {
+      "rodada": 22,
+      "datas": "(4 e 5/8)",
+      "mandante": "Cruzeiro",
+      "visitante": "São Paulo"
+    },
+    {
+      "rodada": 22,
+      "datas": "(4 e 5/8)",
+      "mandante": "Juventude",
+      "visitante": "Athletico-PR"
+    },
+    {
+      "rodada": 22,
+      "datas": "(4 e 5/8)",
+      "mandante": "Coritiba",
+      "visitante": "Fortaleza"
+    },
+    {
+      "rodada": 22,
+      "datas": "(4 e 5/8)",
+      "mandante": "Bahia",
+      "visitante": "Fluminense"
+    },
+    {
+      "rodada": 22,
+      "datas": "(4 e 5/8)",
+      "mandante": "Vila Nova",
+      "visitante": "Vitória"
+    },
+    {
+      "rodada": 23,
+      "datas": "(7, 8 e 9/8)",
+      "mandante": "Fluminense",
+      "visitante": "Cruzeiro"
+    },
+    {
+      "rodada": 23,
+      "datas": "(7, 8 e 9/8)",
+      "mandante": "Bragantino",
+      "visitante": "Corinthians"
+    },
+    {
+      "rodada": 23,
+      "datas": "(7, 8 e 9/8)",
+      "mandante": "Palmeiras",
+      "visitante": "Juventude"
+    },
+    {
+      "rodada": 23,
+      "datas": "(7, 8 e 9/8)",
+      "mandante": "São Paulo",
+      "visitante": "Mirassol"
+    },
+    {
+      "rodada": 23,
+      "datas": "(7, 8 e 9/8)",
+      "mandante": "Novorizontino",
+      "visitante": "Vasco"
+    },
+    {
+      "rodada": 23,
+      "datas": "(7, 8 e 9/8)",
+      "mandante": "Atlético-MG",
+      "visitante": "Bahia"
+    },
+    {
+      "rodada": 23,
+      "datas": "(7, 8 e 9/8)",
+      "mandante": "Grêmio",
+      "visitante": "Coritiba"
+    },
+    {
+      "rodada": 23,
+      "datas": "(7, 8 e 9/8)",
+      "mandante": "Athletico-PR",
+      "visitante": "Vila Nova"
+    },
+    {
+      "rodada": 23,
+      "datas": "(7, 8 e 9/8)",
+      "mandante": "Vitória",
+      "visitante": "Santos"
+    },
+    {
+      "rodada": 23,
+      "datas": "(7, 8 e 9/8)",
+      "mandante": "Fortaleza",
+      "visitante": "Flamengo"
+    },
+    {
+      "rodada": 24,
+      "datas": "(14, 15 e 16/8)",
+      "mandante": "Flamengo",
+      "visitante": "Vasco"
+    },
+    {
+      "rodada": 24,
+      "datas": "(14, 15 e 16/8)",
+      "mandante": "Bragantino",
+      "visitante": "Novorizontino"
+    },
+    {
+      "rodada": 24,
+      "datas": "(14, 15 e 16/8)",
+      "mandante": "Corinthians",
+      "visitante": "São Paulo"
+    },
+    {
+      "rodada": 24,
+      "datas": "(14, 15 e 16/8)",
+      "mandante": "Santos",
+      "visitante": "Fortaleza"
+    },
+    {
+      "rodada": 24,
+      "datas": "(14, 15 e 16/8)",
+      "mandante": "Mirassol",
+      "visitante": "Palmeiras"
+    },
+    {
+      "rodada": 24,
+      "datas": "(14, 15 e 16/8)",
+      "mandante": "Cruzeiro",
+      "visitante": "Atlético-MG"
+    },
+    {
+      "rodada": 24,
+      "datas": "(14, 15 e 16/8)",
+      "mandante": "Grêmio",
+      "visitante": "Fluminense"
+    },
+    {
+      "rodada": 24,
+      "datas": "(14, 15 e 16/8)",
+      "mandante": "Coritiba",
+      "visitante": "Athletico-PR"
+    },
+    {
+      "rodada": 24,
+      "datas": "(14, 15 e 16/8)",
+      "mandante": "Vitória",
+      "visitante": "Bahia"
+    },
+    {
+      "rodada": 24,
+      "datas": "(14, 15 e 16/8)",
+      "mandante": "Vila Nova",
+      "visitante": "Juventude"
+    },
+    {
+      "rodada": 25,
+      "datas": "(25 e 26/8)",
+      "mandante": "Fluminense",
+      "visitante": "Athletico-PR"
+    },
+    {
+      "rodada": 25,
+      "datas": "(25 e 26/8)",
+      "mandante": "Vasco",
+      "visitante": "Vila Nova"
+    },
+    {
+      "rodada": 25,
+      "datas": "(25 e 26/8)",
+      "mandante": "Palmeiras",
+      "visitante": "Santos"
+    },
+    {
+      "rodada": 25,
+      "datas": "(25 e 26/8)",
+      "mandante": "São Paulo",
+      "visitante": "Vitória"
+    },
+    {
+      "rodada": 25,
+      "datas": "(25 e 26/8)",
+      "mandante": "Novorizontino",
+      "visitante": "Corinthians"
+    },
+    {
+      "rodada": 25,
+      "datas": "(25 e 26/8)",
+      "mandante": "Atlético-MG",
+      "visitante": "Grêmio"
+    },
+    {
+      "rodada": 25,
+      "datas": "(25 e 26/8)",
+      "mandante": "Juventude",
+      "visitante": "Flamengo"
+    },
+    {
+      "rodada": 25,
+      "datas": "(25 e 26/8)",
+      "mandante": "Coritiba",
+      "visitante": "Bragantino"
+    },
+    {
+      "rodada": 25,
+      "datas": "(25 e 26/8)",
+      "mandante": "Bahia",
+      "visitante": "Cruzeiro"
+    },
+    {
+      "rodada": 25,
+      "datas": "(25 e 26/8)",
+      "mandante": "Fortaleza",
+      "visitante": "Mirassol"
+    },
+    {
+      "rodada": 26,
+      "datas": "(1 e 2/9)",
+      "mandante": "Flamengo",
+      "visitante": "Palmeiras"
+    },
+    {
+      "rodada": 26,
+      "datas": "(1 e 2/9)",
+      "mandante": "Bragantino",
+      "visitante": "Atlético-MG"
+    },
+    {
+      "rodada": 26,
+      "datas": "(1 e 2/9)",
+      "mandante": "Corinthians",
+      "visitante": "Fortaleza"
+    },
+    {
+      "rodada": 26,
+      "datas": "(1 e 2/9)",
+      "mandante": "Santos",
+      "visitante": "Bahia"
+    },
+    {
+      "rodada": 26,
+      "datas": "(1 e 2/9)",
+      "mandante": "Mirassol",
+      "visitante": "Coritiba"
+    },
+    {
+      "rodada": 26,
+      "datas": "(1 e 2/9)",
+      "mandante": "Cruzeiro",
+      "visitante": "Juventude"
+    },
+    {
+      "rodada": 26,
+      "datas": "(1 e 2/9)",
+      "mandante": "Grêmio",
+      "visitante": "São Paulo"
+    },
+    {
+      "rodada": 26,
+      "datas": "(1 e 2/9)",
+      "mandante": "Athletico-PR",
+      "visitante": "Vasco"
+    },
+    {
+      "rodada": 26,
+      "datas": "(1 e 2/9)",
+      "mandante": "Vitória",
+      "visitante": "Novorizontino"
+    },
+    {
+      "rodada": 26,
+      "datas": "(1 e 2/9)",
+      "mandante": "Vila Nova",
+      "visitante": "Fluminense"
+    },
+    {
+      "rodada": 27,
+      "datas": "(4, 5 e 6/9)",
+      "mandante": "Flamengo",
+      "visitante": "Santos"
+    },
+    {
+      "rodada": 27,
+      "datas": "(4, 5 e 6/9)",
+      "mandante": "Vasco",
+      "visitante": "Cruzeiro"
+    },
+    {
+      "rodada": 27,
+      "datas": "(4, 5 e 6/9)",
+      "mandante": "Palmeiras",
+      "visitante": "Vila Nova"
+    },
+    {
+      "rodada": 27,
+      "datas": "(4, 5 e 6/9)",
+      "mandante": "São Paulo",
+      "visitante": "Bragantino"
+    },
+    {
+      "rodada": 27,
+      "datas": "(4, 5 e 6/9)",
+      "mandante": "Novorizontino",
+      "visitante": "Athletico-PR"
+    },
+    {
+      "rodada": 27,
+      "datas": "(4, 5 e 6/9)",
+      "mandante": "Atlético-MG",
+      "visitante": "Fluminense"
+    },
+    {
+      "rodada": 27,
+      "datas": "(4, 5 e 6/9)",
+      "mandante": "Juventude",
+      "visitante": "Vitória"
+    },
+    {
+      "rodada": 27,
+      "datas": "(4, 5 e 6/9)",
+      "mandante": "Coritiba",
+      "visitante": "Corinthians"
+    },
+    {
+      "rodada": 27,
+      "datas": "(4, 5 e 6/9)",
+      "mandante": "Bahia",
+      "visitante": "Mirassol"
+    },
+    {
+      "rodada": 27,
+      "datas": "(4, 5 e 6/9)",
+      "mandante": "Fortaleza",
+      "visitante": "Grêmio"
+    },
+    {
+      "rodada": 28,
+      "datas": "(11, 12 e 13/9)",
+      "mandante": "Fluminense",
+      "visitante": "Juventude"
+    },
+    {
+      "rodada": 28,
+      "datas": "(11, 12 e 13/9)",
+      "mandante": "Bragantino",
+      "visitante": "Fortaleza"
+    },
+    {
+      "rodada": 28,
+      "datas": "(11, 12 e 13/9)",
+      "mandante": "Corinthians",
+      "visitante": "Bahia"
+    },
+    {
+      "rodada": 28,
+      "datas": "(11, 12 e 13/9)",
+      "mandante": "São Paulo",
+      "visitante": "Santos"
+    },
+    {
+      "rodada": 28,
+      "datas": "(11, 12 e 13/9)",
+      "mandante": "Mirassol",
+      "visitante": "Novorizontino"
+    },
+    {
+      "rodada": 28,
+      "datas": "(11, 12 e 13/9)",
+      "mandante": "Cruzeiro",
+      "visitante": "Flamengo"
+    },
+    {
+      "rodada": 28,
+      "datas": "(11, 12 e 13/9)",
+      "mandante": "Grêmio",
+      "visitante": "Vasco"
+    },
+    {
+      "rodada": 28,
+      "datas": "(11, 12 e 13/9)",
+      "mandante": "Athletico-PR",
+      "visitante": "Palmeiras"
+    },
+    {
+      "rodada": 28,
+      "datas": "(11, 12 e 13/9)",
+      "mandante": "Vitória",
+      "visitante": "Atlético-MG"
+    },
+    {
+      "rodada": 28,
+      "datas": "(11, 12 e 13/9)",
+      "mandante": "Vila Nova",
+      "visitante": "Coritiba"
+    },
+    {
+      "rodada": 29,
+      "datas": "(18 e 19/9)",
+      "mandante": "Flamengo",
+      "visitante": "Fluminense"
+    },
+    {
+      "rodada": 29,
+      "datas": "(18 e 19/9)",
+      "mandante": "Vasco",
+      "visitante": "Vitória"
+    },
+    {
+      "rodada": 29,
+      "datas": "(18 e 19/9)",
+      "mandante": "Corinthians",
+      "visitante": "Palmeiras"
+    },
+    {
+      "rodada": 29,
+      "datas": "(18 e 19/9)",
+      "mandante": "Santos",
+      "visitante": "Grêmio"
+    },
+    {
+      "rodada": 29,
+      "datas": "(18 e 19/9)",
+      "mandante": "Novorizontino",
+      "visitante": "São Paulo"
+    },
+    {
+      "rodada": 29,
+      "datas": "(18 e 19/9)",
+      "mandante": "Cruzeiro",
+      "visitante": "Mirassol"
+    },
+    {
+      "rodada": 29,
+      "datas": "(18 e 19/9)",
+      "mandante": "Juventude",
+      "visitante": "Bragantino"
+    },
+    {
+      "rodada": 29,
+      "datas": "(18 e 19/9)",
+      "mandante": "Coritiba",
+      "visitante": "Atlético-MG"
+    },
+    {
+      "rodada": 29,
+      "datas": "(18 e 19/9)",
+      "mandante": "Bahia",
+      "visitante": "Vila Nova"
+    },
+    {
+      "rodada": 29,
+      "datas": "(18 e 19/9)",
+      "mandante": "Fortaleza",
+      "visitante": "Athletico-PR"
+    },
+    {
+      "rodada": 30,
+      "datas": "(6 e 7/10)",
+      "mandante": "Fluminense",
+      "visitante": "Fortaleza"
+    },
+    {
+      "rodada": 30,
+      "datas": "(6 e 7/10)",
+      "mandante": "Bragantino",
+      "visitante": "Bahia"
+    },
+    {
+      "rodada": 30,
+      "datas": "(6 e 7/10)",
+      "mandante": "Palmeiras",
+      "visitante": "Novorizontino"
+    },
+    {
+      "rodada": 30,
+      "datas": "(6 e 7/10)",
+      "mandante": "São Paulo",
+      "visitante": "Coritiba"
+    },
+    {
+      "rodada": 30,
+      "datas": "(6 e 7/10)",
+      "mandante": "Mirassol",
+      "visitante": "Santos"
+    },
+    {
+      "rodada": 30,
+      "datas": "(6 e 7/10)",
+      "mandante": "Atlético-MG",
+      "visitante": "Vasco"
+    },
+    {
+      "rodada": 30,
+      "datas": "(6 e 7/10)",
+      "mandante": "Grêmio",
+      "visitante": "Juventude"
+    },
+    {
+      "rodada": 30,
+      "datas": "(6 e 7/10)",
+      "mandante": "Athletico-PR",
+      "visitante": "Cruzeiro"
+    },
+    {
+      "rodada": 30,
+      "datas": "(6 e 7/10)",
+      "mandante": "Vitória",
+      "visitante": "Flamengo"
+    },
+    {
+      "rodada": 30,
+      "datas": "(6 e 7/10)",
+      "mandante": "Vila Nova",
+      "visitante": "Corinthians"
+    },
+    {
+      "rodada": 31,
+      "datas": "(9, 10 e 11/10)",
+      "mandante": "Flamengo",
+      "visitante": "Mirassol"
+    },
+    {
+      "rodada": 31,
+      "datas": "(9, 10 e 11/10)",
+      "mandante": "Vasco",
+      "visitante": "São Paulo"
+    },
+    {
+      "rodada": 31,
+      "datas": "(9, 10 e 11/10)",
+      "mandante": "Palmeiras",
+      "visitante": "Vitória"
+    },
+    {
+      "rodada": 31,
+      "datas": "(9, 10 e 11/10)",
+      "mandante": "Santos",
+      "visitante": "Fluminense"
+    },
+    {
+      "rodada": 31,
+      "datas": "(9, 10 e 11/10)",
+      "mandante": "Novorizontino",
+      "visitante": "Fortaleza"
+    },
+    {
+      "rodada": 31,
+      "datas": "(9, 10 e 11/10)",
+      "mandante": "Cruzeiro",
+      "visitante": "Bragantino"
+    },
+    {
+      "rodada": 31,
+      "datas": "(9, 10 e 11/10)",
+      "mandante": "Juventude",
+      "visitante": "Corinthians"
+    },
+    {
+      "rodada": 31,
+      "datas": "(9, 10 e 11/10)",
+      "mandante": "Athletico-PR",
+      "visitante": "Grêmio"
+    },
+    {
+      "rodada": 31,
+      "datas": "(9, 10 e 11/10)",
+      "mandante": "Bahia",
+      "visitante": "Coritiba"
+    },
+    {
+      "rodada": 31,
+      "datas": "(9, 10 e 11/10)",
+      "mandante": "Vila Nova",
+      "visitante": "Atlético-MG"
+    },
+    {
+      "rodada": 32,
+      "datas": "(16, 17 e 18/10)",
+      "mandante": "Fluminense",
+      "visitante": "Novorizontino"
+    },
+    {
+      "rodada": 32,
+      "datas": "(16, 17 e 18/10)",
+      "mandante": "Bragantino",
+      "visitante": "Vasco"
+    },
+    {
+      "rodada": 32,
+      "datas": "(16, 17 e 18/10)",
+      "mandante": "Corinthians",
+      "visitante": "Flamengo"
+    },
+    {
+      "rodada": 32,
+      "datas": "(16, 17 e 18/10)",
+      "mandante": "São Paulo",
+      "visitante": "Vila Nova"
+    },
+    {
+      "rodada": 32,
+      "datas": "(16, 17 e 18/10)",
+      "mandante": "Mirassol",
+      "visitante": "Juventude"
+    },
+    {
+      "rodada": 32,
+      "datas": "(16, 17 e 18/10)",
+      "mandante": "Atlético-MG",
+      "visitante": "Palmeiras"
+    },
+    {
+      "rodada": 32,
+      "datas": "(16, 17 e 18/10)",
+      "mandante": "Grêmio",
+      "visitante": "Cruzeiro"
+    },
+    {
+      "rodada": 32,
+      "datas": "(16, 17 e 18/10)",
+      "mandante": "Coritiba",
+      "visitante": "Santos"
+    },
+    {
+      "rodada": 32,
+      "datas": "(16, 17 e 18/10)",
+      "mandante": "Vitória",
+      "visitante": "Athletico-PR"
+    },
+    {
+      "rodada": 32,
+      "datas": "(16, 17 e 18/10)",
+      "mandante": "Fortaleza",
+      "visitante": "Bahia"
+    },
+    {
+      "rodada": 33,
+      "datas": "(23, 24 e 25/10)",
+      "mandante": "Flamengo",
+      "visitante": "Bahia"
+    },
+    {
+      "rodada": 33,
+      "datas": "(23, 24 e 25/10)",
+      "mandante": "Vasco",
+      "visitante": "Fluminense"
+    },
+    {
+      "rodada": 33,
+      "datas": "(23, 24 e 25/10)",
+      "mandante": "Palmeiras",
+      "visitante": "Bragantino"
+    },
+    {
+      "rodada": 33,
+      "datas": "(23, 24 e 25/10)",
+      "mandante": "Santos",
+      "visitante": "Corinthians"
+    },
+    {
+      "rodada": 33,
+      "datas": "(23, 24 e 25/10)",
+      "mandante": "Mirassol",
+      "visitante": "Atlético-MG"
+    },
+    {
+      "rodada": 33,
+      "datas": "(23, 24 e 25/10)",
+      "mandante": "Cruzeiro",
+      "visitante": "Coritiba"
+    },
+    {
+      "rodada": 33,
+      "datas": "(23, 24 e 25/10)",
+      "mandante": "Juventude",
+      "visitante": "Fortaleza"
+    },
+    {
+      "rodada": 33,
+      "datas": "(23, 24 e 25/10)",
+      "mandante": "Athletico-PR",
+      "visitante": "São Paulo"
+    },
+    {
+      "rodada": 33,
+      "datas": "(23, 24 e 25/10)",
+      "mandante": "Vitória",
+      "visitante": "Grêmio"
+    },
+    {
+      "rodada": 33,
+      "datas": "(23, 24 e 25/10)",
+      "mandante": "Vila Nova",
+      "visitante": "Novorizontino"
+    },
+    {
+      "rodada": 34,
+      "datas": "(27 e 28/10)",
+      "mandante": "Fluminense",
+      "visitante": "Vitória"
+    },
+    {
+      "rodada": 34,
+      "datas": "(27 e 28/10)",
+      "mandante": "Bragantino",
+      "visitante": "Santos"
+    },
+    {
+      "rodada": 34,
+      "datas": "(27 e 28/10)",
+      "mandante": "Corinthians",
+      "visitante": "Mirassol"
+    },
+    {
+      "rodada": 34,
+      "datas": "(27 e 28/10)",
+      "mandante": "São Paulo",
+      "visitante": "Palmeiras"
+    },
+    {
+      "rodada": 34,
+      "datas": "(27 e 28/10)",
+      "mandante": "Novorizontino",
+      "visitante": "Flamengo"
+    },
+    {
+      "rodada": 34,
+      "datas": "(27 e 28/10)",
+      "mandante": "Atlético-MG",
+      "visitante": "Athletico-PR"
+    },
+    {
+      "rodada": 34,
+      "datas": "(27 e 28/10)",
+      "mandante": "Grêmio",
+      "visitante": "Vila Nova"
+    },
+    {
+      "rodada": 34,
+      "datas": "(27 e 28/10)",
+      "mandante": "Coritiba",
+      "visitante": "Juventude"
+    },
+    {
+      "rodada": 34,
+      "datas": "(27 e 28/10)",
+      "mandante": "Bahia",
+      "visitante": "Vasco"
+    },
+    {
+      "rodada": 34,
+      "datas": "(27 e 28/10)",
+      "mandante": "Fortaleza",
+      "visitante": "Cruzeiro"
+    },
+    {
+      "rodada": 35,
+      "datas": "(3 e 4/11)",
+      "mandante": "Flamengo",
+      "visitante": "Coritiba"
+    },
+    {
+      "rodada": 35,
+      "datas": "(3 e 4/11)",
+      "mandante": "Vasco",
+      "visitante": "Mirassol"
+    },
+    {
+      "rodada": 35,
+      "datas": "(3 e 4/11)",
+      "mandante": "Palmeiras",
+      "visitante": "Fluminense"
+    },
+    {
+      "rodada": 35,
+      "datas": "(3 e 4/11)",
+      "mandante": "São Paulo",
+      "visitante": "Atlético-MG"
+    },
+    {
+      "rodada": 35,
+      "datas": "(3 e 4/11)",
+      "mandante": "Novorizontino",
+      "visitante": "Grêmio"
+    },
+    {
+      "rodada": 35,
+      "datas": "(3 e 4/11)",
+      "mandante": "Cruzeiro",
+      "visitante": "Corinthians"
+    },
+    {
+      "rodada": 35,
+      "datas": "(3 e 4/11)",
+      "mandante": "Juventude",
+      "visitante": "Santos"
+    },
+    {
+      "rodada": 35,
+      "datas": "(3 e 4/11)",
+      "mandante": "Athletico-PR",
+      "visitante": "Bahia"
+    },
+    {
+      "rodada": 35,
+      "datas": "(3 e 4/11)",
+      "mandante": "Vitória",
+      "visitante": "Fortaleza"
+    },
+    {
+      "rodada": 35,
+      "datas": "(3 e 4/11)",
+      "mandante": "Vila Nova",
+      "visitante": "Bragantino"
+    },
+    {
+      "rodada": 36,
+      "datas": "(20, 21 e 22/11)",
+      "mandante": "Fluminense",
+      "visitante": "São Paulo"
+    },
+    {
+      "rodada": 36,
+      "datas": "(20, 21 e 22/11)",
+      "mandante": "Bragantino",
+      "visitante": "Flamengo"
+    },
+    {
+      "rodada": 36,
+      "datas": "(20, 21 e 22/11)",
+      "mandante": "Corinthians",
+      "visitante": "Athletico-PR"
+    },
+    {
+      "rodada": 36,
+      "datas": "(20, 21 e 22/11)",
+      "mandante": "Santos",
+      "visitante": "Cruzeiro"
+    },
+    {
+      "rodada": 36,
+      "datas": "(20, 21 e 22/11)",
+      "mandante": "Mirassol",
+      "visitante": "Vila Nova"
+    },
+    {
+      "rodada": 36,
+      "datas": "(20, 21 e 22/11)",
+      "mandante": "Atlético-MG",
+      "visitante": "Novorizontino"
+    },
+    {
+      "rodada": 36,
+      "datas": "(20, 21 e 22/11)",
+      "mandante": "Grêmio",
+      "visitante": "Palmeiras"
+    },
+    {
+      "rodada": 36,
+      "datas": "(20, 21 e 22/11)",
+      "mandante": "Coritiba",
+      "visitante": "Vitória"
+    },
+    {
+      "rodada": 36,
+      "datas": "(20, 21 e 22/11)",
+      "mandante": "Bahia",
+      "visitante": "Juventude"
+    },
+    {
+      "rodada": 36,
+      "datas": "(20, 21 e 22/11)",
+      "mandante": "Fortaleza",
+      "visitante": "Vasco"
+    },
+    {
+      "rodada": 37,
+      "datas": "(27 e 28/11)",
+      "mandante": "Fluminense",
+      "visitante": "Bragantino"
+    },
+    {
+      "rodada": 37,
+      "datas": "(27 e 28/11)",
+      "mandante": "Vasco",
+      "visitante": "Juventude"
+    },
+    {
+      "rodada": 37,
+      "datas": "(27 e 28/11)",
+      "mandante": "Palmeiras",
+      "visitante": "Coritiba"
+    },
+    {
+      "rodada": 37,
+      "datas": "(27 e 28/11)",
+      "mandante": "São Paulo",
+      "visitante": "Flamengo"
+    },
+    {
+      "rodada": 37,
+      "datas": "(27 e 28/11)",
+      "mandante": "Novorizontino",
+      "visitante": "Cruzeiro"
+    },
+    {
+      "rodada": 37,
+      "datas": "(27 e 28/11)",
+      "mandante": "Atlético-MG",
+      "visitante": "Fortaleza"
+    },
+    {
+      "rodada": 37,
+      "datas": "(27 e 28/11)",
+      "mandante": "Grêmio",
+      "visitante": "Bahia"
+    },
+    {
+      "rodada": 37,
+      "datas": "(27 e 28/11)",
+      "mandante": "Athletico-PR",
+      "visitante": "Mirassol"
+    },
+    {
+      "rodada": 37,
+      "datas": "(27 e 28/11)",
+      "mandante": "Vitória",
+      "visitante": "Corinthians"
+    },
+    {
+      "rodada": 37,
+      "datas": "(27 e 28/11)",
+      "mandante": "Vila Nova",
+      "visitante": "Santos"
+    },
+    {
+      "rodada": 38,
+      "datas": "(1/12)",
+      "mandante": "Flamengo",
+      "visitante": "Atlético-MG"
+    },
+    {
+      "rodada": 38,
+      "datas": "(1/12)",
+      "mandante": "Bragantino",
+      "visitante": "Athletico-PR"
+    },
+    {
+      "rodada": 38,
+      "datas": "(1/12)",
+      "mandante": "Corinthians",
+      "visitante": "Grêmio"
+    },
+    {
+      "rodada": 38,
+      "datas": "(1/12)",
+      "mandante": "Santos",
+      "visitante": "Vasco"
+    },
+    {
+      "rodada": 38,
+      "datas": "(1/12)",
+      "mandante": "Mirassol",
+      "visitante": "Vitória"
+    },
+    {
+      "rodada": 38,
+      "datas": "(1/12)",
+      "mandante": "Cruzeiro",
+      "visitante": "Vila Nova"
+    },
+    {
+      "rodada": 38,
+      "datas": "(1/12)",
+      "mandante": "Juventude",
+      "visitante": "Novorizontino"
+    },
+    {
+      "rodada": 38,
+      "datas": "(1/12)",
+      "mandante": "Coritiba",
+      "visitante": "Fluminense"
+    },
+    {
+      "rodada": 38,
+      "datas": "(1/12)",
+      "mandante": "Bahia",
+      "visitante": "Palmeiras"
+    },
+    {
+      "rodada": 38,
+      "datas": "(1/12)",
+      "mandante": "Fortaleza",
+      "visitante": "São Paulo"
+    }
+  ]
+}

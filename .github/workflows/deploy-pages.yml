@@ -23,6 +23,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+        with:
+          ref: ${{ github.ref }}
+
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
@@ -47,6 +50,7 @@ jobs:
           path: frontend/dist
 
   deploy:
+    if: always() && !cancelled() && needs.build.result == 'success'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

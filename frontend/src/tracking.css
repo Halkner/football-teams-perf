@@ -1,0 +1,258 @@
+.mobile-tabs {display:none}
+:where(button,select,a,input,textarea,[tabindex]):focus-visible {
+  outline: 2px solid #76ffcc;
+  outline-offset: 3px;
+}
+.track-loading,.offline,.schedule [role=alert] {
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  color:#d7e6f8;font-size:14px;line-height:1.55;padding:12px 0;
+}
+.track-loading::before {
+  content:'';width:14px;height:14px;border-radius:50%;border:2px solid #526379;
+  border-top-color:var(--mint);animation:waiting .9s linear infinite;
+}
+@keyframes waiting {to { transform:rotate(360deg) }}
+@media(prefers-reduced-motion:reduce){.track-loading::before{animation:none}}
+.offline {border-bottom:1px solid #896c33;color:#ffda8c}
+.schedule button,.schedule a,.rank-guide a,main [role=alert] button {color:var(--mint);font-weight:600;min-height:44px}
+.schedule .row,.standings .row {flex-wrap:wrap;gap:8px}
+.schedule p,.rank-guide p,.standings p {font-size:14px;line-height:1.55;color:#c1cfe0}
+.calendar-note {margin:6px 0 0}
+.calendar-updated {display:block;margin-top:5px}
+.rank-season {color:#bdd0e4;font-size:13px;font-weight:600}
+.next-match,.season-summary {
+  background:linear-gradient(108deg,#12342f,#0e1c2c 80%);
+  border:1px solid #30584f;border-radius:13px;
+  display:flex;align-items:center;gap:16px;
+  justify-content:space-between;flex-wrap:wrap;padding:18px 22px;margin:18px 0;
+}
+.next-match>div:first-child,.season-summary>div:first-child {display:flex;gap:14px;align-items:center}
+.next-match strong,.season-summary strong,.season-summary b {display:block;font-size:19px;margin-top:5px}
+.next-match small,.season-summary small,.season-summary svg,.next-match svg {color:var(--mint);font-weight:600}
+.next-match>span,.season-summary span {color:#cfdeef;font-size:13px}
+.next-match>span {border-radius:6px;padding:6px 10px;background:#1f344b}
+.plan-filter,.plan-filter label,.cal-filters {display:flex;align-items:center;gap:12px;flex-wrap:wrap;min-width:0}
+.plan-filter {padding:10px 0 16px;border-bottom:1px solid var(--line);font-size:14px}
+.plan-filter label {font-weight:600;max-width:100%}
+.plan-filter button {gap:5px}
+.cal-filters {margin-top:18px;font-size:14px}
+.plan-filter .cal-count {margin:0}
+.plan-filter .cal-count:has(+ label) {width:100%}
+.plan-filter > button:first-of-type {margin-inline-start:auto}
+.schedule select {
+  padding:9px 14px;max-width:100%;min-width:0;min-height:44px;text-overflow:ellipsis;
+  border:1px solid #415873;background:#101e30;border-radius:9px;color:#eef6ff;font-weight:600;
+}
+.cal-filters select {width:185px}
+.plan-filter .plan-select {width:min(410px,100%)}
+.cal-month h3 {font-size:17px;letter-spacing:-.02em;color:var(--mint);margin:25px 0 0}
+.cal-month table {table-layout:fixed;font-size:14px}
+.cal-month td {padding:16px 6px;color:#c0d1e5}
+.cal-month td:first-child {width:23%;font-variant-numeric:tabular-nums}
+.cal-month td:first-child span {display:inline-block;color:#ecf6ff;font-weight:650;width:36px}
+.cal-month td:nth-child(2) {width:43%}
+.cal-month td:nth-child(3),.cal-month td:nth-child(4) {text-align:right}
+.cal-match,.cal-match span,.rank-team {display:flex;align-items:center;gap:10px;font-weight:650;color:#f4f8ff}
+.cal-match {justify-content:center}
+.cal-match img,.rank-team img {width:26px;height:29px;object-fit:contain;flex:none}
+.cal-match b {color:#adbed1;white-space:nowrap;min-width:45px;text-align:center}
+.cal-match span {flex:1;min-width:0}
+.cal-match span:first-child {justify-content:flex-end;text-align:right}
+[data-result=V] {color:#74f6bc}
+[data-result=E] {color:#ffcf69}
+[data-result=D] {color:#ff9292}
+.standings table {font-size:14px;font-variant-numeric:tabular-nums}
+.standings td,.standings th {text-align:center;padding:4px 7px;white-space:nowrap}
+.standings thead th {padding-block:13px}
+.standings th:nth-child(2),.standings th[scope=row] {text-align:left}
+.standings.all-clubs :is(td, th):nth-child(3) {text-align:right}
+.standings tbody td:first-child {width:42px;color:#c5d4e6;font-weight:650}
+.standings tbody td:nth-child(3) {color:var(--mint);font-size:16px}
+.standings:not(.all-clubs) td:last-child {text-align:right}
+.rank-team {min-height:46px;text-align:left;white-space:normal;overflow-wrap:anywhere;line-height:1.2}
+.rank-team:hover {color:var(--mint);text-decoration:underline}
+.rank-zones,.form-strip {display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.form-strip {justify-content:center;flex-wrap:nowrap}
+.form-strip span {display:grid;place-items:center;border-radius:50%;width:23px;height:23px;font-size:12px;font-weight:700;background:color-mix(in srgb,currentColor 13%,transparent)}
+.rank-zones {gap:12px 22px;margin:20px 0;font-size:13px}
+[data-zone=groups] {--band:#62ebaf}
+[data-zone=playoff] {--band:#6cb8ff}
+[data-zone=sula] {--band:#d49cfc}
+[data-zone=down] {--band:#ff7979}
+.standings [data-zone] {box-shadow:inset 3px 0 var(--band,transparent)}
+.rank-zones span {padding:2px 9px}
+@media(max-width:1050px){
+  .cal-month td {font-size:13px;padding:13px 3px}
+  .cal-match,.cal-match span {gap:6px}
+  .cal-match b {min-width:25px}
+  .cal-month td:first-child {width:21%}
+  .cal-month td:nth-child(2) {width:45%}
+  .standings td,.standings th {padding:4px;font-size:13px}
+  .form-strip {gap:3px}
+}
+@media(max-width:900px){
+  .all-clubs table,.all-clubs tbody {display:block}
+  .all-clubs thead {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .all-clubs tbody tr {
+    display:grid;grid-template-columns:repeat(8,minmax(0,1fr));
+    align-items:center;border-bottom:1px solid #34445b;padding:4px 0 12px;position:relative
+  }
+  .all-clubs tbody td,.all-clubs tbody th {border:0;padding:0;min-width:0}
+  .all-clubs tbody td:first-child {width:auto;line-height:36px}
+  .all-clubs tbody th {grid-column:2/7}
+  .all-clubs tbody td:nth-child(3) {grid-column:7/9;font-size:17px;text-align:right;padding-right:4px}
+  .all-clubs tbody .rank-team {padding-inline-end:4px}
+  .all-clubs td:nth-child(3)::after {content:' pts';font-size:12px}
+  .all-clubs tbody td:nth-child(n+4):not(:last-child)::before {content:attr(data-stat);display:block;color:#b4c6dc;font-size:11px;margin:4px 0}
+  .all-clubs tbody td:nth-child(11) {font-size:12px}
+  .all-clubs tbody td:last-child {grid-column:1/-1;padding-top:10px}
+  .all-clubs .form-strip {justify-content:flex-start;gap:5px;padding-left:10px}
+  .all-clubs .form-strip::before {content:'Últimos 5';font-size:12px;color:#b4c6dc;margin-right:5px}
+  .all-clubs .form-strip span {width:20px;height:20px}
+  .all-clubs .form-strip:not(:has(span)) {display:none}
+  .all-clubs td:last-child:not(:has(.form-strip span)) {display:none}
+  .all-clubs tbody tr {grid-template-columns: repeat(7,minmax(0,1fr)) 1.65fr}
+}
+@media(max-width:767px){
+  html {scroll-padding-bottom:calc(86px + env(safe-area-inset-bottom))}
+  main {padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+  .mobile-tabs {
+    position:fixed;inset:auto 0 0;z-index:5;
+    display:grid;grid-template-columns:repeat(4,1fr);
+    padding:0 max(4px,env(safe-area-inset-left)) env(safe-area-inset-bottom);
+    background:#091421;border-top:1px solid #32465e;box-shadow:0 -6px 20px #050b142b
+  }
+  .mobile-tabs button {
+    display:flex;flex-direction:column;justify-content:center;min-height:65px;
+    gap:5px;font-size:12px;font-weight:600;color:#bccce0;position:relative;
+  }
+  .mobile-tabs button[aria-current] {color:var(--mint);background:linear-gradient(#1b463e66,transparent)}
+  .mobile-tabs button[aria-current]::before {
+    content:'';position:absolute;inset:0 22% auto;height:3px;background:var(--mint);border-radius:0 0 4px 4px
+  }
+  .mobile-tabs button:focus-visible {outline-offset:-3px}
+  #main-menu>button:nth-child(-n+4) {display:none}
+  .schedule p,.rank-guide p,.standings p {font-size:13px}
+  .next-match,.season-summary {padding:14px;gap:13px}
+  .season-summary>div:first-child {width:100%}
+  .next-match .cal-match {width:100%;order:3;justify-content:center;font-size:14px}
+  .next-match>span {padding:0;background:transparent;font-size:12px}
+  .next-match strong {font-size:16px}
+  .plan-filter label,.plan-filter .plan-select {width:100%}
+  .plan-filter .plan-select {font-size:13px}
+  .plan-filter {gap:2px;padding-bottom:6px}
+  .cal-filters {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px;margin-top:10px}
+  .schedule select {font-size:13px;padding:9px 7px;width:100%}
+  .cal-filters select:nth-child(3):last-child {grid-column:1/-1}
+  .cal-filters button {justify-content:center;min-height:44px}
+  .cal-month table,.cal-month tbody {display:block}
+  .cal-month tr {display:grid;grid-template-columns:auto 1fr;align-items:center;gap:12px 4px;padding:16px 0;border-top:1px solid #2e4056}
+  .cal-month tr td:nth-child(n) {padding:0;border:0;width:auto;font-size:12px}
+  .cal-month td:nth-child(2) {grid-row:2;grid-column:1/-1}
+  .cal-month td:nth-child(4) {grid-column:1/-1;text-align:center}
+  .cal-month td:first-child span {width:30px}
+  .cal-match {font-size:13px}
+  .cal-match img {width:22px;height:25px}
+  .cal-match span {overflow-wrap:anywhere}
+  .chart select {font-size:13px}
+  .account button,input,textarea {font-size:14px}
+  .schedule .row,.standings .row {gap:6px}
+  .rank-zones {display:grid;grid-template-columns:1fr 1fr;font-size:12px;gap:12px 6px}
+}
+@media(max-width:360px){
+  .cal-match,.cal-match span {gap:4px;font-size:12px}
+  .next-match .cal-match {font-size:12px}
+  .season-summary strong {font-size:16px}
+}
+
+.plan-filter:not(:has(label)) {gap:4px 12px;padding-block:4px 8px}
+@media(max-width:900px) {
+  .preseason.all-clubs tbody tr {padding:3px 0}
+  .preseason.all-clubs tbody td:nth-child(n+4) {display:none}
+}
+@media(max-width:767px) {
+  .plan-filter:not(:has(label)) button {min-height:44px}
+  .account button {font-size:13px}
+  .season-summary + .intro:empty {display:none}
+}
+@media(max-width:365px) {
+  .account button {font-size:12px;padding-inline:5px}
+}
+
+.waiting-team { min-height: 150px; justify-content: center; }
+.empty-team .actions button {
+  border: 1px solid #415976;
+  color: var(--mint);
+  padding: 10px 14px;
+  border-radius: 8px;
+  min-height: 44px;
+}
+.next-pick {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 14px;
+  color: #c8d9ea;
+}
+.next-pick b { color: #f2f7ff; }
+.next-pick [data-result=V] { color: var(--mint); }
+.next-pick [data-result=D] { color: #ff9995; }
+.next-pick [data-result=E] { color: var(--gold); }
+@media (max-width: 767px) {
+  .next-match { gap: 6px; margin: 10px 0; padding: 10px 12px; }
+  .next-pick { order: 4; width: 100%; border-top: 1px solid #33505c; padding-top: 10px; font-size: 13px; }
+  .schedule .plan-filter {padding-top:4px}
+  .schedule .plan-filter label { gap: 6px; }
+  .cal-month h3 {margin-top:16px}
+  .cal-month tr {gap:8px 4px;padding-block:12px}
+}
+
+.rank-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  font-size: 13px;
+  color: #c1cfe0;
+  margin: 12px 0;
+}
+.rank-key b { color: #f4f8ff; }
+@media (max-width: 400px) {
+  .rank-key { font-size: 12px; gap: 6px 10px; }
+}
+
+.load-error {flex-wrap:wrap;gap:10px 18px;overflow-wrap:anywhere}
+.load-error > button {flex:none;min-height:44px}
+
+.loading-cards {
+  margin-block: 12px 18px;
+}
+.loading-cards .projection-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.card-placeholder {
+  display: grid;
+  align-content: center;
+  gap: 15px;
+  min-width: 0;
+  min-height: 184px;
+  padding: 20px;
+  border: 1px solid #314256;
+  border-radius: 16px;
+  background: #0e1b2b;
+}
+.card-placeholder span {
+  width: 66%;
+  height: 12px;
+  border-radius: 5px;
+  background: #26384e;
+}
+.card-placeholder span:first-child { width: 36%; }
+.card-placeholder span:nth-child(2) { height: 27px; }
+.card-placeholder span:last-child { width: 49%; }
+.plan-filter .load-error { width: 100%; }
+.plan-filter .track-loading { margin: 0; padding: 4px 0; }
+@media (max-width: 767px) {
+  .loading-cards .projection-grid { grid-template-columns: minmax(0, 1fr); }
+  .card-placeholder:nth-child(2) { display: none; }
+}

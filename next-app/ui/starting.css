@@ -1,0 +1,6 @@
+/* Keep streamed server markup available to assistive technology only when active. */
+.server-copy {display:none}
+@media (scripting:none){
+  .initial-screen {display:none}
+  .server-copy {display:block}
+}

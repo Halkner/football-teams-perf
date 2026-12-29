@@ -1,0 +1,24 @@
+Flamengo https://storage.googleapis.com/crf-strapi-media-hml/Flamengo_RJ_BRA_7224611566/Flamengo_RJ_BRA_7224611566.png
+Athletico-PR https://www.athletico.com.br/wp-content/themes/hurricane/assets/images/logo-cap-white.png
+Atlético-MG https://s.sde.globo.com/media/organizations/2018/03/10/atletico-mg.svg
+Bahia https://s.sde.globo.com/media/organizations/2018/03/11/bahia.svg
+Botafogo https://s.sde.globo.com/media/organizations/2019/02/04/botafogo-svg.svg
+Bragantino https://s.sde.globo.com/media/organizations/2021/06/28/bragantino.svg
+Chapecoense https://s.sde.globo.com/media/organizations/2021/06/21/CHAPECOENSE-2018.svg
+Corinthians https://s.sde.globo.com/media/organizations/2024/10/09/Corinthians_2024_Q4ahot4.svg
+Coritiba https://s.sde.globo.com/media/organizations/2018/03/11/coritiba.svg
+Cruzeiro https://s.sde.globo.com/media/organizations/2021/02/13/cruzeiro_2021.svg
+Fluminense https://s.sde.globo.com/media/organizations/2018/03/11/fluminense.svg
+Fortaleza https://s.sde.globo.com/media/organizations/2021/09/19/Fortaleza_2021_1.svg
+Grêmio https://s.sde.globo.com/media/organizations/2018/03/12/gremio.svg
+Internacional https://s.sde.globo.com/media/organizations/2018/03/11/internacional.svg
+Juventude https://s.sde.globo.com/media/organizations/2021/04/29/Juventude-2021-01.svg
+Mirassol https://s.sde.globo.com/media/organizations/2026/07/17/MIrassol.svg
+Novorizontino https://s.sde.globo.com/media/organizations/2019/01/08/Novohorizontino.svg
+Palmeiras https://s.sde.globo.com/media/organizations/2019/07/06/Palmeiras.svg
+Remo https://s.sde.globo.com/media/organizations/2021/02/25/Remo-PA.svg
+Santos https://s.sde.globo.com/media/organizations/2018/03/12/santos.svg
+São Paulo https://s.sde.globo.com/media/organizations/2018/03/11/sao-paulo.svg
+Vasco https://s.sde.globo.com/media/organizations/2021/09/04/vasco_SVG.svg
+Vila Nova https://s.sde.globo.com/media/organizations/2021/04/07/vilanova.svg
+Vitória https://s.sde.globo.com/media/organizations/2025/12/18/Vitoria_2025.svg

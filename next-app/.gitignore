@@ -1,0 +1,15 @@
+node_modules/
+.next/
+.env*
+next-env.d.ts
+*.tsbuildinfo
+benchmark.local.json
+__pycache__/
+/tests-desktop.png
+/tests-preview.png
+
+visual-local/
+generated-ui/
+
+/public/projeta-native.css
+/public/projeta-shared.css
