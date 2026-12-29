@@ -1,0 +1,1 @@
+{"name":"projeta-sql-tests","private":true,"scripts":{"test":"node publications.mjs && node calendar.mjs"},"devDependencies":{"@electric-sql/pglite":"^0.6.3"}}
