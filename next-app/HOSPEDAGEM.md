@@ -22,6 +22,13 @@ Executar `node tests/cost.mjs`. Modelo de planejamento com duas páginas SSR por
 
 US$ 0 nos dois primeiros cenários isolados, sujeito às demais cotas. Em 50 mil com 50% frias são 1,1 milhão de pedidos, acima do limite dos dois. Para caber, no máximo 44,4% frias nesse modelo, sem margem para robôs ou proxy. Com 90 builds, apenas os builds consumiriam 6 vCPU-h na AWS segundo a hipótese. Dez minutos para o pico representam em média 333 pedidos CDN/s e 16,7 RPC/s frios. Não há garantia de concorrência. Não inclui domínio, DNS pago, e-mail transacional, logs externos, fotos, backups adicionais, chamadas de edição ou serviços AWS avulsos. Cotá-los separadamente se necessários. Não habilitar excedentes nem upgrades automáticos.
 
+## Deploy pelo GitHub Actions
+
+- O workflow **Next · CI e Vercel** roda o build e os testes em PRs e mudanças relevantes. Atualizações automáticas que alteram somente `frontend/data/last.json` não disparam o workflow.
+- Um push na `main` com o CI verde atualiza `https://projeta-fc-previa.vercel.app`. O environment `vercel-preview` usa `VERCEL_PREVIEW_TOKEN` com acesso à Vercel. Configure as variáveis de runtime do Next na Vercel para cada ambiente. A prévia tem a proteção de acesso da Vercel.
+- Para publicar, incremente a versão e dispare o workflow na `main` pela aba Actions com **publicar_producao** marcado. Depois que os testes e a prévia concluírem, abra a prévia para conferir. Só então use **Review deployments** para aprovar `vercel-production`. Configure `Halkner` como revisor obrigatório, limite o environment à `main` e salve `VERCEL_PRODUCTION_TOKEN` nele. A execução para se não encontrar o revisor obrigatório.
+- Após a aprovação, o workflow prepara o deploy de produção, atualiza o domínio e confere a versão, o calendário e a rota de login. Em caso de falha depois da promoção, confira o relatório do job e o histórico de deploys na Vercel para decidir sobre o rollback.
+
 ## Medição e operação
 
 - Opt-in local com `sessionStorage.setItem('projeta:metrics','1')` e recarga. Remover a chave e recarregar para desligar. Console projeta.metric, sem exportador. LCP, INP, CLS e TTFB por documento de entrada, usando o último valor por métrica. INP requer interação. Primeira e recorrente indicam visitas na aba, não estado garantido do cache. Card e gráfico medem presença no DOM desde o início do documento ou montagem da rota SPA. Erros JS e alertas de interface são contados separadamente. Ativar `PROJETA_METRICS=1` no processo para medir tempo até cabeçalhos e sucesso por operação pública ou categoria privada, sem payload. Nenhum identificador pessoal nos eventos.

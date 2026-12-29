@@ -1,0 +1,156 @@
+name: Next · CI e Vercel
+
+on:
+  pull_request:
+    paths:
+      - .github/workflows/next-vercel.yml
+      - .node-version
+      - next-app/**
+      - frontend/src/**
+      - frontend/data/**
+      - '!frontend/data/last.json'
+      - supabase/**
+  push:
+    paths:
+      - .github/workflows/next-vercel.yml
+      - .node-version
+      - next-app/**
+      - frontend/src/**
+      - frontend/data/**
+      - '!frontend/data/last.json'
+      - supabase/**
+  workflow_dispatch:
+    inputs:
+      publicar_producao:
+        description: Solicitar publicação em produção após validar a prévia
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: next-vercel-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name != 'workflow_dispatch' }}
+
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+  PYTHONUTF8: '1'
+
+jobs:
+  ci:
+    name: Build e testes
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .node-version
+          package-manager-cache: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - name: Instalar dependências dos lockfiles
+        run: |
+          npm --prefix next-app ci --no-audit
+          npm --prefix supabase/tests ci --no-audit
+          python -m pip install -r next-app/tests/requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Validar calendário e banco
+        run: |
+          node --test frontend/scripts/*.test.mjs
+          npm --prefix supabase/tests test
+      - name: Build, auditoria e testes Next
+        working-directory: next-app
+        run: |
+          npm run build
+          npm run audit:local
+          node tests/artifacts.mjs
+          node --test tests/*.test.mjs
+          python tests/publication.py
+          python tests/admin_access.py
+          python tests/google_login.py
+          python tests/csp.py
+
+  preview:
+    name: Publicar prévia
+    if: github.repository == 'Halkner/football-teams-perf' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: ci
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: projeta-fc-preview
+      cancel-in-progress: false
+    environment:
+      name: vercel-preview
+      url: ${{ steps.deploy.outputs.url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .node-version
+          package-manager-cache: false
+      - name: Preparar pacote e CLI
+        id: package
+        run: |
+          npm install --prefix "$RUNNER_TEMP/vercel-cli" --no-audit --no-fund vercel@69.10.0
+          package_path=$(node next-app/package-vercel.mjs)
+          printf 'path=%s\n' "$package_path" >> "$GITHUB_OUTPUT"
+      - name: Enviar pacote e atualizar a URL de prévia
+        id: deploy
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_PREVIEW_TOKEN }}
+          VERCEL_PACKAGE: ${{ steps.package.outputs.path }}
+          VERCEL_CLI: ${{ runner.temp }}/vercel-cli/node_modules/vercel/dist/vc.js
+        run: node next-app/deploy-vercel-ci.mjs preview
+
+  release-check:
+    name: Verificar versão e regra de aprovação
+    if: github.event_name == 'workflow_dispatch' && inputs.publicar_producao && github.ref == 'refs/heads/main'
+    needs: preview
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .node-version
+          package-manager-cache: false
+      - run: node next-app/deploy-vercel-ci.mjs release-check
+
+  production:
+    name: Publicar produção
+    if: github.event_name == 'workflow_dispatch' && inputs.publicar_producao && github.ref == 'refs/heads/main'
+    needs: release-check
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: vercel-production
+      url: https://projeta-fc.vercel.app
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .node-version
+          package-manager-cache: false
+      - name: Preparar pacote e CLI
+        id: package
+        run: |
+          npm install --prefix "$RUNNER_TEMP/vercel-cli" --no-audit --no-fund vercel@69.10.0
+          package_path=$(node next-app/package-vercel.mjs)
+          printf 'path=%s\n' "$package_path" >> "$GITHUB_OUTPUT"
+      - name: Preparar produção, promover e conferir o domínio público
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_PRODUCTION_TOKEN }}
+          VERCEL_PACKAGE: ${{ steps.package.outputs.path }}
+          VERCEL_CLI: ${{ runner.temp }}/vercel-cli/node_modules/vercel/dist/vc.js
+        run: node next-app/deploy-vercel-ci.mjs production

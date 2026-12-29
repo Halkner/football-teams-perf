@@ -1,6 +1,7 @@
 """Exercita a navegação de login com respostas simuladas do Google e Supabase."""
 import hashlib
 import json
+import os
 from urllib.parse import urlencode, urlsplit
 
 from playwright.sync_api import expect, sync_playwright
@@ -107,7 +108,7 @@ def visit(browser, origin, provider, width, api):
 
 if __name__ == "__main__":
     with sync_playwright() as playwright:
-        browser = playwright.chromium.launch(channel="msedge")
+        browser = playwright.chromium.launch(channel="msedge" if os.name == "nt" else None)
         local_preview(browser, validate=visit, environment={
             "VERCEL_ENV": "production", "GOOGLE_LOGIN_CLIENT_ID": "login-fixture.apps.googleusercontent.com",
         })

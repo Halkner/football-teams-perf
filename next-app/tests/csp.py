@@ -258,7 +258,7 @@ def local_preview(browser, validate=visit, environment=None):
 
 if __name__ == "__main__":
     with sync_playwright() as playwright:
-        browser = playwright.chromium.launch(channel="msedge")
+        browser = playwright.chromium.launch(channel="msedge" if os.name == "nt" else None)
         remote = os.getenv("PROJETA_CSP_PREVIEW_URL", "").rstrip("/")
         if remote:
             provider = os.environ["PROJETA_CSP_SUPABASE_ORIGIN"].rstrip("/")

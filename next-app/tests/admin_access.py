@@ -177,7 +177,7 @@ with tempfile.TemporaryDirectory(prefix=".admin-access-", dir=app) as folder, \
                 time.sleep(0.1)
         else:
             raise TimeoutError("Next não abriu a porta de teste")
-        browser = playwright.chromium.launch(channel="msedge")
+        browser = playwright.chromium.launch(channel="msedge" if os.name == "nt" else None)
         expect.set_options(timeout=15000)
         for width in (1366, 390):
             for account in (None, "viewer", "creator", "manager"):

@@ -1,0 +1,127 @@
+import {execFileSync} from 'node:child_process'
+import {appendFileSync,readFileSync} from 'node:fs'
+import {setTimeout as delay} from 'node:timers/promises'
+
+const project='prj_X6lbAxzG4MrBBgRVbChnZ7A2A2LG'
+const scope='halkners-projects'
+const repository='Halkner/football-teams-perf'
+const preview='https://projeta-fc-previa.vercel.app'
+const production='https://projeta-fc.vercel.app'
+const approvalApi='https://api.github.com/repos/'+repository+'/environments/vercel-production'
+const {version}=JSON.parse(readFileSync(new URL('./package.json',import.meta.url),'utf8'))
+const runtimeKeys=['NEXT_PUBLIC_SUPABASE_URL','NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY',
+  'PROJETA_PUBLIC_RPC','GOOGLE_LOGIN_CLIENT_ID']
+
+if(!/^\d+\.\d+\.\d+$/.test(version)) throw Error('A versão deve seguir o formato x.y.z.')
+
+async function get(url){
+  const response=await fetch(url,{redirect:'error',signal:AbortSignal.timeout(15000)})
+  if(!response.ok) throw Error('HTTP '+response.status+' ao conferir '+url)
+  return response
+}
+
+function readVersion(html){
+  const found=/<meta name="app-version" content="(\d+\.\d+\.\d+)"/.exec(html)
+  if(!found) throw Error('Versão do Projeta FC ausente no HTML público.')
+  return found[1]
+}
+
+function compareVersions(left,right){
+  const a=left.split('.').map(Number),b=right.split('.').map(Number)
+  return a[0]-b[0]||a[1]-b[1]||a[2]-b[2]
+}
+
+async function checkProduction(){
+  if(process.env.GITHUB_REPOSITORY!==repository||process.env.GITHUB_REF!=='refs/heads/main'||
+      process.env.GITHUB_EVENT_NAME!=='workflow_dispatch'){
+    throw Error('Produção exige uma solicitação manual na main.')
+  }
+  const [environment,live]=await Promise.all([
+    get(approvalApi).then(response=>response.json()),
+    get(production).then(response=>response.text()).then(readVersion),
+  ])
+  if(!environment.protection_rules?.some(rule=>rule.type==='required_reviewers'&&
+      rule.reviewers?.some(entry=>entry.type==='User'&&entry.reviewer?.login==='Halkner'))){
+    throw Error('Configure Halkner como revisor obrigatório em vercel-production.')
+  }
+  if(compareVersions(version,live)<=0){
+    throw Error('Incremente a versão antes de publicar. Produção: '+live+'; pacote: '+version)
+  }
+  console.log('Versão '+version+' acima da produção '+live+' e regra de revisão confirmada.')
+}
+
+function vercel(args,json=false){
+  const cli=process.env.VERCEL_CLI
+  if(!cli) throw Error('Caminho da CLI Vercel ausente.')
+  const output=execFileSync(process.execPath,[cli,...args,'--scope',scope],{
+    encoding:'utf8',stdio:['ignore',json?'pipe':'inherit','inherit'],
+  })
+  return json?JSON.parse(output):undefined
+}
+
+function deploy(environment){
+  const folder=process.env.VERCEL_PACKAGE
+  if(!folder) throw Error('Pacote de deploy ausente.')
+  if(process.env.GITHUB_ACTIONS==='true'&&!process.env.VERCEL_TOKEN) throw Error('Secret da Vercel ausente no environment.')
+  const {envs}=vercel(['env','ls','--environment',environment,'--project',project,'--json'],true)
+  const names=new Set(envs.map(item=>item.key))
+  const missing=runtimeKeys.filter(key=>!names.has(key))
+  if(missing.length) throw Error('Variáveis ausentes na Vercel ('+environment+'): '+missing.join(', '))
+  const origin=environment==='production'?production:preview
+  const args=['deploy',folder,'--project',project,'--yes','--no-wait','--json',
+    '--env','SITE_URL='+origin,'--build-env','SITE_URL='+origin]
+  if(environment==='production') args.push('--prod','--skip-domain')
+  const {deployment}=vercel(args,true)
+  if(deployment?.environment!==environment||!/^dpl_[a-zA-Z0-9]+$/.test(deployment.id)||
+      !/^https:\/\/[a-z0-9-]+\.vercel\.app$/.test(deployment.url)){
+    throw Error('O retorno da Vercel não confirmou o ambiente solicitado.')
+  }
+  vercel(['deploy','wait',deployment.id,'--timeout','8m'])
+  return deployment
+}
+
+function summarize(url){
+  if(process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT,'url='+url+'\n')
+  if(process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY,'[Projeta FC v'+version+']('+url+')\n')
+  console.log('Projeta FC v'+version+' · '+url)
+}
+
+async function verifyProduction(){
+  for(let attempt=0;attempt<5;attempt++){
+    try{
+      const [home,calendar,login]=await Promise.all([
+        get(production).then(response=>response.text()).then(readVersion),
+        get(production+'/api/calendar').then(response=>response.json()),
+        get(production+'/entrar'),
+      ])
+      if(home===version&&calendar[2026]?.games?.length===380&&calendar[2027]?.games?.length===380&&
+        login.headers.get('content-security-policy')?.includes('https://accounts.google.com/gsi/')) return
+    }catch(error){
+      console.warn(error.message)
+    }
+    if(attempt<4) await delay(4000)
+  }
+  throw Error('A validação pública falhou. Confira o deploy e avalie reverter pela Vercel.')
+}
+
+switch(process.argv[2]){
+  case 'preview': {
+    const deployment=deploy('preview')
+    vercel(['alias','set',deployment.url,new URL(preview).host])
+    summarize(preview)
+    break
+  }
+  case 'release-check':
+    await checkProduction()
+    break
+  case 'production': {
+    await checkProduction()
+    const deployment=deploy('production')
+    vercel(['promote',deployment.id,'--yes','--timeout','3m'])
+    await verifyProduction()
+    summarize(production)
+    break
+  }
+  default:
+    throw Error('Informe preview, release-check ou production.')
+}
